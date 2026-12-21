@@ -111,7 +111,7 @@ Pandai Berpancasila memiliki potensi untuk terus dikembangkan melalui penambahan
 
 ## 👨‍💻 Pengembang
 
-**Jonathan Jakobus Siregar**
+**Jonathan Jakobus Siregar** <br>
 **Hayaza Algi Fachry**
 
 Mahasiswa Teknologi Rekayasa Perangkat Lunak (TRPL).
