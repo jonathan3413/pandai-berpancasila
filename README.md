@@ -1,148 +1,113 @@
 # 🇮🇩 Pandai Berpancasila
 
-### Platform Pembelajaran Pancasila Digital yang Interaktif, Edukatif, dan Informatif
-
 <p align="center">
-  <strong>Belajar Pancasila, Memahami Sejarah, Mengamalkan Nilai-Nilainya.</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Pandai%20Berpancasila-red?style=for-the-badge" alt="Project">
-  <img src="https://img.shields.io/badge/Status-Development-blue?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
+  <strong>Platform Edukasi Pancasila Berbasis Digital</strong>
+  <br>
+  Mengenal Sejarah, Memahami Nilai, dan Mengamalkan Pancasila.
+  <br><br>
+  <img src="https://img.shields.io/badge/Platform-Web%20Application-2563eb?style=flat-square" />
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Backend-Supabase-3ecf8e?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Development-blue?style=flat-square" />
 </p>
 
 ---
 
-## 📖 Tentang Proyek
+## 📌 Tentang Pandai Berpancasila
 
-**Pandai Berpancasila** merupakan platform pembelajaran berbasis web yang dirancang untuk membantu masyarakat, khususnya generasi muda, memahami Pancasila secara lebih menarik dan interaktif.
+**Pandai Berpancasila** adalah platform edukasi berbasis website yang dikembangkan untuk menghadirkan media pembelajaran Pancasila yang informatif, interaktif, dan mudah diakses.
 
-Website ini menghadirkan informasi mengenai sejarah lahirnya Pancasila, proses perumusan dasar negara, tokoh-tokoh penting, serta penerapan nilai-nilai Pancasila dalam kehidupan sehari-hari.
+Platform ini dirancang untuk membantu pengguna mengenal lebih dalam sejarah lahirnya Pancasila, memahami proses perumusan dasar negara, mengenal tokoh-tokoh penting, serta mempelajari penerapan nilai-nilai Pancasila dalam kehidupan sehari-hari.
 
-Proyek ini dikembangkan sebagai bentuk pemanfaatan teknologi digital dalam mendukung pendidikan kewarganegaraan dan meningkatkan kesadaran generasi muda terhadap pentingnya nilai-nilai Pancasila.
-
-## ✨ Fitur Utama
-
-- 📚 **Materi Pancasila**  
-  Menyediakan informasi edukatif mengenai Pancasila dan nilai-nilai yang terkandung di dalamnya.
-
-- 🏛️ **Sejarah Pancasila**  
-  Mempelajari perjalanan sejarah, proses perumusan, dan lahirnya Pancasila sebagai dasar negara Indonesia.
-
-- 👥 **Tokoh Perumus Pancasila**  
-  Mengenal tokoh-tokoh yang berperan penting dalam proses perumusan Pancasila.
-
-- 💬 **Kolom Diskusi dan Komentar**  
-  Memungkinkan pengunjung menyampaikan pendapat, berdiskusi, dan berbagi pandangan mengenai penerapan Pancasila.
-
-- 🛡️ **Admin Dashboard**  
-  Menyediakan fasilitas pengelolaan konten dan moderasi komentar untuk administrator.
-
-- 📱 **Responsive Design**  
-  Tampilan website dirancang agar dapat diakses melalui komputer, tablet, maupun smartphone.
-
-## 🛠️ Teknologi yang Digunakan
-
-| Teknologi | Kegunaan |
-|---|---|
-| HTML5 | Struktur halaman website |
-| CSS3 | Desain dan tata letak antarmuka |
-| JavaScript | Interaksi dan fungsionalitas website |
-| Supabase | Backend, database, dan autentikasi |
-| Git | Version control |
-| GitHub | Penyimpanan source code |
-
-## 📂 Struktur Proyek
-
-Struktur direktori utama proyek:
-
-```text
-pandai-berpancasila/
-│
-├── index.html
-├── README.md
-│
-├── css/
-│   ├── style.css
-│   └── sejarah.css
-│
-├── js/
-│   ├── auth.js
-│   ├── comments.js
-│   └── ...
-│
-├── pages/
-│   ├── sejarah.html
-│   ├── ...
-│
-└── assets/
-    ├── images/
-    ├── icons/
-    └── ...
-```
-
-*Catatan: Struktur di atas merupakan gambaran umum. Sesuaikan dengan direktori aktual proyek.*
-
-## 🚀 Cara Menjalankan Proyek
-
-### 1. Clone Repository
-
-```bash
-git clone https://github.com/jonathan3413/pandai-berpancasila.git
-```
-
-### 2. Masuk ke Direktori Proyek
-
-```bash
-cd pandai-berpancasila
-```
-
-### 3. Jalankan Website
-
-Website dapat dijalankan menggunakan ekstensi **Live Server** pada Visual Studio Code.
-
-1. Buka folder proyek menggunakan VS Code.
-2. Instal ekstensi Live Server jika belum tersedia.
-3. Klik kanan pada file `index.html`.
-4. Pilih **Open with Live Server**.
-
-Website akan terbuka melalui browser secara lokal.
-
-## ⚙️ Konfigurasi Supabase
-
-Proyek ini menggunakan Supabase sebagai layanan backend untuk mendukung fitur database, autentikasi, dan pengelolaan komentar.
-
-Untuk menghubungkan proyek dengan Supabase:
-
-1. Buat proyek melalui [Supabase](https://supabase.com/).
-2. Dapatkan Project URL dan Publishable Key dari dashboard Supabase.
-3. Konfigurasikan kredensial pada file konfigurasi proyek.
-4. Siapkan tabel database, Row Level Security (RLS), dan kebijakan akses sesuai kebutuhan aplikasi.
-
-**Keamanan:** Jangan pernah memasukkan Supabase Secret Key atau service role key ke dalam kode frontend maupun repository publik.
+Melalui pemanfaatan teknologi web, Pandai Berpancasila berupaya menjadikan pembelajaran Pancasila lebih relevan dengan perkembangan teknologi dan kebutuhan generasi digital.
 
 ## 🎯 Tujuan Pengembangan
 
-Pandai Berpancasila dikembangkan dengan tujuan:
+Pengembangan Pandai Berpancasila memiliki beberapa tujuan utama:
 
-1. Meningkatkan pemahaman masyarakat terhadap Pancasila.
-2. Menghadirkan media pembelajaran yang lebih modern dan mudah diakses.
-3. Memanfaatkan teknologi web sebagai sarana edukasi digital.
-4. Mendorong generasi muda untuk menerapkan nilai-nilai Pancasila dalam kehidupan sehari-hari.
-5. Menumbuhkan ruang diskusi digital yang positif dan edukatif.
+- Meningkatkan pemahaman masyarakat mengenai sejarah dan nilai-nilai Pancasila.
+- Menghadirkan media pembelajaran yang menarik dan mudah dipahami.
+- Memanfaatkan teknologi digital sebagai sarana edukasi kewarganegaraan.
+- Mendorong generasi muda untuk menerapkan nilai-nilai Pancasila.
+- Menyediakan ruang interaksi dan diskusi yang positif mengenai Pancasila.
 
-## 🤝 Kontribusi
+## ✨ Fitur Utama
 
-Kontribusi dan saran pengembangan sangat terbuka untuk membantu meningkatkan kualitas proyek ini.
+| Fitur | Deskripsi |
+|---|---|
+| 📚 Materi Pancasila | Informasi edukatif mengenai dasar negara dan lima sila Pancasila. |
+| 🏛️ Sejarah Pancasila | Pembahasan sejarah lahirnya Pancasila dan proses perumusannya. |
+| 👥 Tokoh Perumus | Informasi mengenai tokoh-tokoh yang berperan dalam perumusan Pancasila. |
+| 💬 Diskusi dan Komentar | Fasilitas interaksi bagi pengguna untuk menyampaikan pendapat dan berdiskusi. |
+| 🛡️ Admin Dashboard | Panel administrasi untuk pengelolaan dan moderasi komentar. |
+| 📱 Responsive Interface | Antarmuka yang menyesuaikan berbagai ukuran layar perangkat. |
 
-Jika ingin berkontribusi:
+## 🧰 Teknologi
 
-1. Fork repository ini.
-2. Buat branch baru untuk perubahan.
-3. Lakukan perubahan atau penambahan fitur.
-4. Commit perubahan.
-5. Ajukan Pull Request.
+Pandai Berpancasila dikembangkan menggunakan beberapa teknologi berikut:
+
+### Frontend
+- **HTML5** sebagai struktur utama halaman website.
+- **CSS3** untuk pengaturan desain, tata letak, animasi, dan responsivitas.
+- **JavaScript** untuk menangani interaksi dan fungsionalitas aplikasi.
+
+### Backend dan Database
+- **Supabase** sebagai layanan backend.
+- **PostgreSQL** sebagai sistem manajemen basis data.
+- **Supabase Authentication** untuk mendukung autentikasi.
+- **Row Level Security (RLS)** untuk mengatur hak akses data.
+
+### Development Tools
+- **Visual Studio Code** sebagai editor kode.
+- **Git** untuk version control.
+- **GitHub** sebagai platform pengelolaan repositori kode.
+
+## 🏗️ Arsitektur Sistem
+
+Secara umum, sistem Pandai Berpancasila terdiri dari tiga komponen utama:
+
+1. **Presentation Layer**  
+   Menampilkan antarmuka website dan konten pembelajaran kepada pengguna menggunakan HTML, CSS, dan JavaScript.
+
+2. **Application Layer**  
+   Mengelola logika aplikasi, interaksi pengguna, pengelolaan komentar, dan komunikasi dengan layanan backend.
+
+3. **Data Layer**  
+   Menggunakan Supabase dan PostgreSQL untuk menyimpan serta mengelola data aplikasi dengan kebijakan keamanan yang sesuai.
+
+## 📂 Struktur Proyek
+
+Proyek ini memiliki pemisahan file berdasarkan fungsi dan kebutuhan pengembangan, meliputi:
+
+- **HTML**: Halaman utama dan halaman informasi.
+- **CSS**: Pengaturan tampilan dan desain setiap halaman.
+- **JavaScript**: Logika aplikasi, autentikasi, dan interaksi pengguna.
+- **Assets**: Gambar, ikon, ilustrasi, dan aset pendukung lainnya.
+- **README.md**: Dokumentasi proyek.
+
+## 🔐 Keamanan Sistem
+
+Keamanan menjadi salah satu aspek penting dalam pengembangan Pandai Berpancasila.
+
+Beberapa pendekatan yang digunakan meliputi:
+
+- Pengaturan akses database menggunakan Row Level Security (RLS).
+- Pembatasan hak akses berdasarkan peran pengguna.
+- Pengelolaan autentikasi administrator.
+- Validasi input pada fitur interaksi pengguna.
+- Pemisahan kredensial publik dan rahasia backend.
+
+**Catatan:** Supabase Secret Key dan Service Role Key tidak boleh disimpan dalam kode frontend atau repositori publik.
+
+## 🌱 Pengembangan Selanjutnya
+
+Pandai Berpancasila memiliki potensi untuk terus dikembangkan melalui penambahan berbagai fitur, seperti:
+
+- Kuis interaktif mengenai Pancasila.
+- Sistem evaluasi pemahaman pengguna.
+- Materi pembelajaran yang lebih beragam.
+- Peningkatan fitur diskusi dan moderasi.
+- Pengembangan pengalaman pengguna yang lebih optimal.
 
 ## 👨‍💻 Pengembang
 
@@ -150,21 +115,30 @@ Jika ingin berkontribusi:
 
 Mahasiswa Teknologi Rekayasa Perangkat Lunak (TRPL).
 
-Mengembangkan Pandai Berpancasila sebagai proyek pembelajaran dan implementasi teknologi web untuk mendukung pendidikan Pancasila di era digital.
+Pandai Berpancasila dikembangkan sebagai proyek pembelajaran dan implementasi teknologi pengembangan web dengan mengangkat pendidikan Pancasila sebagai fokus utama.
 
-- GitHub: [@jonathan3413](https://github.com/jonathan3413)
-- Repository: [pandai-berpancasila](https://github.com/jonathan3413/pandai-berpancasila)
+<p>
+  <a href="https://github.com/jonathan3413">
+    <img src="https://img.shields.io/badge/GitHub-jonathan3413-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+## 🤝 Kontribusi
+
+Saran, masukan, dan kontribusi pengembangan sangat dihargai untuk meningkatkan kualitas Pandai Berpancasila.
+
+Setiap kontribusi diharapkan dapat membantu menjadikan platform ini sebagai media edukasi digital yang lebih baik dan bermanfaat.
 
 ## 📄 Lisensi
 
-Proyek ini menggunakan lisensi MIT. Silakan lihat file `LICENSE` untuk informasi lebih lanjut.
+Proyek ini menggunakan lisensi **MIT**. Ketentuan penggunaan, distribusi, dan modifikasi mengikuti ketentuan yang tercantum dalam file lisensi proyek.
 
 ---
 
 <p align="center">
-  🇮🇩 <strong>PANDAI BERPANCASILA</strong>
+  <strong>🇮🇩 PANDAI BERPANCASILA</strong>
   <br>
   <i>Memahami Pancasila, Menghidupi Nilainya, Membangun Indonesia.</i>
   <br><br>
-  Dibuat dengan semangat belajar dan teknologi.
+  <sub>Developed with dedication by Jonathan Jakobus Siregar.</sub>
 </p>
