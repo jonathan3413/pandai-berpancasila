@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuis Pancasila - Pancasila Digital</title>
+<meta name="description" content="Kuis Pancasila interaktif dengan ratusan soal, mode latihan dan ujian, timer, pembahasan, dan riwayat hasil.">
+<meta name="theme-color" content="#C83232">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kuis Pancasila - Pancasila Digital">
+<meta property="og:description" content="Kuis Pancasila interaktif dengan ratusan soal, mode latihan dan ujian, timer, pembahasan, dan riwayat hasil.">
+<meta property="og:locale" content="id_ID">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/kuis.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="kuis" data-root="">
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="navbar"><div class="container nav-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">P</span>Pancasila Digital</a>
+<button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<nav aria-label="Navigasi utama"><ul class="nav-links" id="nav-links"><li><a href="index.html">Beranda</a></li><li><a href="sejarah.html">Sejarah</a></li><li><a href="materi.html">Materi</a></li><li><a href="tokoh.html">Tokoh</a></li><li><a href="kuis.html" aria-current="page">Kuis</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="container"><h1>Kuis Pancasila</h1><p>Uji pemahaman Anda dengan soal acak dari bank soal. Pilih jumlah soal dan mode pengerjaan.</p></div></section>
+<section class="section"><div class="container"><div class="quiz-box" id="quiz-app"></div></div></section>
+</main>
+<footer class="footer"><div class="container">
+<div class="footer-grid"><div><h4>Pancasila Digital</h4><p>Platform belajar sejarah, tokoh, nilai, dan penerapan Pancasila.</p></div>
+<div><h4>Halaman</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="sejarah.html">Sejarah</a></li><li><a href="materi.html">Materi</a></li><li><a href="tokoh.html">Tokoh</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="tutorial.html">Tutorial pemasangan</a></li></ul></div>
+<div><h4>Sumber materi</h4><p class="small">Materi disusun dari rumusan Pembukaan UUD 1945 dan catatan sejarah sidang BPUPKI dan PPKI. Periksa kembali dengan buku teks resmi untuk keperluan akademik.</p></div></div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Pancasila Digital.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/main.js"></script><script src="js/questions.js"></script><script src="js/quiz.js"></script>
+</body>
+</html>

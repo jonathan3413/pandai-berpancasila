@@ -1,0 +1,16 @@
+{
+  "name": "website-pancasila",
+  "version": "1.0.0",
+  "description": "Pancasila Digital: platform belajar Pancasila (GitHub Pages + Supabase)",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1",
+    "build": "node scripts/build.js",
+    "test": "node scripts/build.js --check",
+    "create-admin": "node scripts/create-admin.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4"
+  },
+  "engines": { "node": ">=18" }
+}

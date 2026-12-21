@@ -1,0 +1,22 @@
+.quiz-box{max-width:820px;margin:0 auto}
+.opt-group{display:flex;gap:8px;flex-wrap:wrap}
+.q-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem;color:var(--text-2);margin-bottom:10px}
+.q-timer{font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+.q-text{font-size:1.25rem;font-weight:600;margin:18px 0}
+.choices{display:flex;flex-direction:column;gap:10px}
+.choice{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;font:inherit;color:inherit;cursor:pointer}
+.choice:hover:not([disabled]){border-color:var(--primary)}
+.choice .k{flex:none;width:26px;height:26px;border-radius:50%;background:var(--surface-dark);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.choice.sel{border-color:var(--primary);background:var(--primary-soft)}.choice.sel .k{background:var(--primary);color:#fff}
+.choice.right{border-color:var(--ok);background:#eef7f1}.choice.right .k{background:var(--ok);color:#fff}
+.choice.wrong{border-color:var(--primary);background:var(--primary-soft)}.choice.wrong .k{background:var(--primary);color:#fff}
+.explain{margin-top:16px;padding:14px 16px;background:var(--surface);border-left:3px solid var(--primary);border-radius:var(--radius)}
+.q-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.q-map{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.q-map button{width:34px;height:34px;border-radius:6px;border:1px solid var(--border);background:#fff;font:inherit;font-size:.8rem;cursor:pointer}
+.q-map button.ans{background:var(--surface-dark)}.q-map button.cur{border-color:var(--primary);outline:2px solid var(--primary)}
+.q-map button.un{border-style:dashed}
+.score{font-size:3rem;font-weight:700;color:var(--primary)}
+.rev{border-top:1px solid var(--border);padding:16px 0}.rev.ok h4::before{content:"Benar \00B7  ";color:var(--ok)}.rev.no h4::before{content:"Salah \00B7  ";color:var(--primary-dark)}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem}.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}.tbl th{background:var(--surface);font-weight:600}
+.tbl-wrap{overflow-x:auto}

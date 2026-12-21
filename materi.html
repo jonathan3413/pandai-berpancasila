@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materi Pancasila - Pancasila Digital</title>
+<meta name="description" content="Materi pembelajaran Pancasila: pengertian, fungsi, kedudukan, nilai, makna lima sila, dan contoh penerapannya.">
+<meta name="theme-color" content="#C83232">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Materi Pancasila - Pancasila Digital">
+<meta property="og:description" content="Materi pembelajaran Pancasila: pengertian, fungsi, kedudukan, nilai, makna lima sila, dan contoh penerapannya.">
+<meta property="og:locale" content="id_ID">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/materi.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="materi" data-root="">
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="navbar"><div class="container nav-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">P</span>Pancasila Digital</a>
+<button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<nav aria-label="Navigasi utama"><ul class="nav-links" id="nav-links"><li><a href="index.html">Beranda</a></li><li><a href="sejarah.html">Sejarah</a></li><li><a href="materi.html" aria-current="page">Materi</a></li><li><a href="tokoh.html">Tokoh</a></li><li><a href="kuis.html">Kuis</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="container"><h1>Materi Pancasila</h1><p>Pengertian, kedudukan, nilai, dan penerapan Pancasila. Tandai materi yang sudah selesai dan simpan bookmark.</p></div></section>
+<section class="section"><div class="container mat-wrap">
+<div class="progress-box"><div class="row"><span>Progress belajar</span><span id="mat-progress-txt"></span></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progress belajar materi"><i id="mat-bar"></i></div></div>
+<div class="toolbar"><div class="grow"><label for="mat-search" class="hp" style="position:static;height:auto">Cari materi</label><input id="mat-search" type="search" placeholder="Cari materi..."></div><button class="chip" id="mat-bm-only" aria-pressed="false">Hanya bookmark</button></div>
+<div class="chips" id="mat-cats" style="margin-bottom:20px" aria-label="Kategori materi"></div>
+<div class="mat-list" id="mat-list"></div></div></section>
+<section class="section section-alt" id="diskusi"><div class="container"><div class="section-head"><h2>Ruang diskusi</h2><p>Tulis pertanyaan atau pendapat Anda. Komentar tampil untuk semua pengunjung.</p></div><div id="comments"></div></div></section>
+</main>
+<footer class="footer"><div class="container">
+<div class="footer-grid"><div><h4>Pancasila Digital</h4><p>Platform belajar sejarah, tokoh, nilai, dan penerapan Pancasila.</p></div>
+<div><h4>Halaman</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="sejarah.html">Sejarah</a></li><li><a href="materi.html">Materi</a></li><li><a href="tokoh.html">Tokoh</a></li><li><a href="kuis.html">Kuis</a></li><li><a href="tutorial.html">Tutorial pemasangan</a></li></ul></div>
+<div><h4>Sumber materi</h4><p class="small">Materi disusun dari rumusan Pembukaan UUD 1945 dan catatan sejarah sidang BPUPKI dan PPKI. Periksa kembali dengan buku teks resmi untuk keperluan akademik.</p></div></div>
+<div class="footer-bottom">&copy; <span id="year">2026</span> Pancasila Digital.</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/main.js"></script><script src="js/materials.js"></script><script src="js/comments.js"></script>
+</body>
+</html>

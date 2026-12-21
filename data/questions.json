@@ -1,0 +1,4592 @@
+[
+{
+"code": "SEJ-001",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Hari Lahir Pancasila diperingati setiap tanggal ...",
+"options": [
+"17 Agustus",
+"18 Agustus",
+"1 Oktober",
+"1 Juni"
+],
+"correct_index": 3,
+"explanation": "Tanggal 1 Juni merujuk pada pidato Soekarno tentang dasar negara pada 1 Juni 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-002",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Pancasila disahkan sebagai dasar negara pada tanggal ...",
+"options": [
+"17 Agustus 1945",
+"1 Juni 1945",
+"18 Agustus 1945",
+"22 Juni 1945"
+],
+"correct_index": 2,
+"explanation": "Pengesahan dilakukan oleh PPKI sehari setelah proklamasi.",
+"is_active": true
+},
+{
+"code": "SEJ-003",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Kata Pancasila berasal dari bahasa ...",
+"options": [
+"Arab",
+"Sanskerta",
+"Latin",
+"Belanda"
+],
+"correct_index": 1,
+"explanation": "Panca berarti lima dan sila berarti dasar atau asas dalam bahasa Sanskerta.",
+"is_active": true
+},
+{
+"code": "SEJ-004",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Arti kata sila dalam istilah Pancasila adalah ...",
+"options": [
+"dasar atau asas",
+"negara",
+"rakyat",
+"hukum"
+],
+"correct_index": 0,
+"explanation": "Pancasila berarti lima dasar atau lima asas.",
+"is_active": true
+},
+{
+"code": "SEJ-005",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Kitab Negarakertagama yang memuat istilah Pancasila ditulis oleh ...",
+"options": [
+"Mpu Tantular",
+"Mpu Sendok",
+"Mpu Kanwa",
+"Mpu Prapanca"
+],
+"correct_index": 3,
+"explanation": "Negarakertagama adalah karya Mpu Prapanca pada masa Majapahit.",
+"is_active": true
+},
+{
+"code": "SEJ-006",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Janji kemerdekaan bagi Indonesia di kemudian hari diumumkan oleh Perdana Menteri Jepang ...",
+"options": [
+"Hideki Tojo",
+"Kumakichi Harada",
+"Kuniaki Koiso",
+"Hisaichi Terauchi"
+],
+"correct_index": 2,
+"explanation": "Koiso mengumumkannya pada 7 September 1944.",
+"is_active": true
+},
+{
+"code": "SEJ-007",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Janji kemerdekaan dari Perdana Menteri Koiso diumumkan pada tahun ...",
+"options": [
+"1942",
+"1944",
+"1943",
+"1945"
+],
+"correct_index": 1,
+"explanation": "Pengumuman terjadi pada 7 September 1944 ketika Jepang mulai terdesak.",
+"is_active": true
+},
+{
+"code": "SEJ-008",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Pidato tentang dasar negara yang kemudian dikenal sebagai lahirnya Pancasila disampaikan pada ...",
+"options": [
+"1 Juni 1945",
+"29 Mei 1945",
+"31 Mei 1945",
+"22 Juni 1945"
+],
+"correct_index": 0,
+"explanation": "Pidato ini disampaikan Soekarno dalam sidang pertama BPUPKI.",
+"is_active": true
+},
+{
+"code": "SEJ-009",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Lembaga yang mengesahkan Pancasila beserta UUD 1945 adalah ...",
+"options": [
+"BPUPKI",
+"KNIP",
+"MPR",
+"PPKI"
+],
+"correct_index": 3,
+"explanation": "PPKI bersidang pada 18 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-010",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Dokumen yang memuat rumusan resmi Pancasila adalah ...",
+"options": [
+"Piagam Jakarta",
+"Naskah Proklamasi",
+"Pembukaan UUD 1945",
+"Supersemar"
+],
+"correct_index": 2,
+"explanation": "Rumusan resmi terdapat dalam alinea keempat Pembukaan UUD 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-011",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Naskah Piagam Jakarta ditandatangani pada tanggal ...",
+"options": [
+"29 Mei 1945",
+"22 Juni 1945",
+"10 Juli 1945",
+"18 Agustus 1945"
+],
+"correct_index": 1,
+"explanation": "Piagam Jakarta dihasilkan oleh Panitia Sembilan pada 22 Juni 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-012",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Dekret Presiden 5 Juli 1959 menyatakan bahwa ...",
+"options": [
+"UUD 1945 berlaku kembali",
+"UUDS 1950 diperpanjang",
+"Konstitusi RIS diberlakukan",
+"Pemilu segera digelar"
+],
+"correct_index": 0,
+"explanation": "Dekret membubarkan Konstituante dan memberlakukan kembali UUD 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-013",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Konstitusi RIS mulai berlaku pada ...",
+"options": [
+"17 Agustus 1945",
+"17 Agustus 1950",
+"5 Juli 1959",
+"27 Desember 1949"
+],
+"correct_index": 3,
+"explanation": "Konstitusi RIS berlaku setelah pengakuan kedaulatan pada akhir 1949.",
+"is_active": true
+},
+{
+"code": "SEJ-014",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Hari Kesaktian Pancasila diperingati setiap tanggal ...",
+"options": [
+"1 Juni",
+"18 Agustus",
+"1 Oktober",
+"28 Oktober"
+],
+"correct_index": 2,
+"explanation": "Peringatan ini ditetapkan setelah peristiwa 30 September 1965.",
+"is_active": true
+},
+{
+"code": "SEJ-015",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "P4 adalah singkatan dari ...",
+"options": [
+"Pedoman Pembinaan Perilaku Pancasila",
+"Pedoman Penghayatan dan Pengamalan Pancasila",
+"Panduan Pelaksanaan Pendidikan Pancasila",
+"Program Penataran Pancasila Pelajar"
+],
+"correct_index": 1,
+"explanation": "P4 diatur dalam Ketetapan MPR Nomor II/MPR/1978.",
+"is_active": true
+},
+{
+"code": "SEJ-016",
+"category": "Sejarah Pancasila",
+"difficulty": "sulit",
+"question": "Ketetapan MPR yang mengatur Pedoman Penghayatan dan Pengamalan Pancasila adalah Tap MPR Nomor ...",
+"options": [
+"II/MPR/1978",
+"XVIII/MPR/1998",
+"I/MPR/2003",
+"III/MPR/2000"
+],
+"correct_index": 0,
+"explanation": "Tap MPR II/MPR/1978 menjadi dasar P4.",
+"is_active": true
+},
+{
+"code": "SEJ-017",
+"category": "Sejarah Pancasila",
+"difficulty": "sulit",
+"question": "Ketetapan MPR yang mencabut P4 dan menegaskan Pancasila sebagai dasar negara adalah Tap MPR Nomor ...",
+"options": [
+"II/MPR/1978",
+"V/MPR/1973",
+"VI/MPR/2001",
+"XVIII/MPR/1998"
+],
+"correct_index": 3,
+"explanation": "Ketetapan ini lahir pada masa Reformasi.",
+"is_active": true
+},
+{
+"code": "SEJ-018",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Undang-Undang yang menetapkan Pancasila sebagai asas tunggal organisasi kemasyarakatan adalah UU Nomor ...",
+"options": [
+"12 Tahun 2011",
+"7 Tahun 2018",
+"8 Tahun 1985",
+"24 Tahun 2016"
+],
+"correct_index": 2,
+"explanation": "UU Nomor 8 Tahun 1985 mengatur organisasi kemasyarakatan.",
+"is_active": true
+},
+{
+"code": "SEJ-019",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "BPIP merupakan singkatan dari ...",
+"options": [
+"Badan Perumus Ideologi Pancasila",
+"Badan Pembinaan Ideologi Pancasila",
+"Badan Pengkajian Ideologi Pancasila",
+"Badan Pengamalan Ideologi Pancasila"
+],
+"correct_index": 1,
+"explanation": "BPIP dibentuk pada 2018 melalui Perpres Nomor 7 Tahun 2018.",
+"is_active": true
+},
+{
+"code": "SEJ-020",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Keputusan Presiden yang menetapkan 1 Juni sebagai Hari Lahir Pancasila terbit pada tahun ...",
+"options": [
+"2016",
+"1945",
+"1966",
+"2010"
+],
+"correct_index": 0,
+"explanation": "Keppres Nomor 24 Tahun 2016 juga menetapkan hari tersebut sebagai hari libur nasional.",
+"is_active": true
+},
+{
+"code": "SEJ-021",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Menurut Soekarno, nama Pancasila diperolehnya dari ...",
+"options": [
+"seorang pejabat Jepang",
+"kitab suci agama",
+"naskah Piagam Jakarta",
+"seorang teman yang ahli bahasa"
+],
+"correct_index": 3,
+"explanation": "Soekarno menyebut hal itu dalam pidato 1 Juni 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-022",
+"category": "Sejarah Pancasila",
+"difficulty": "sulit",
+"question": "Pada masa Konstitusi RIS dan UUDS 1950, lima asas dasar negara tercantum dalam ...",
+"options": [
+"batang tubuh pasal 1",
+"penjelasan UUD 1945",
+"mukadimah konstitusi",
+"Piagam Jakarta saja"
+],
+"correct_index": 2,
+"explanation": "Rumusannya berbeda susunan katanya dari rumusan 18 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "SEJ-023",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Perancang lambang negara Garuda Pancasila adalah ...",
+"options": [
+"Mohammad Yamin",
+"Sultan Hamid II",
+"Ki Hajar Dewantara",
+"Soepomo"
+],
+"correct_index": 1,
+"explanation": "Rancangan Sultan Hamid II disempurnakan sebelum ditetapkan.",
+"is_active": true
+},
+{
+"code": "SEJ-024",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Semboyan Bhinneka Tunggal Ika dikutip dari kitab ...",
+"options": [
+"Sutasoma",
+"Negarakertagama",
+"Pararaton",
+"Arjunawiwaha"
+],
+"correct_index": 0,
+"explanation": "Kakawin Sutasoma karya Mpu Tantular memuat frasa tersebut.",
+"is_active": true
+},
+{
+"code": "SEJ-025",
+"category": "Sejarah Pancasila",
+"difficulty": "mudah",
+"question": "Jumlah sila dalam Pancasila adalah ...",
+"options": [
+"tiga",
+"empat",
+"enam",
+"lima"
+],
+"correct_index": 3,
+"explanation": "Panca berarti lima.",
+"is_active": true
+},
+{
+"code": "SEJ-026",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Jepang menyerah kepada Sekutu pada tanggal ...",
+"options": [
+"6 Agustus 1945",
+"17 Agustus 1945",
+"15 Agustus 1945",
+"18 Agustus 1945"
+],
+"correct_index": 2,
+"explanation": "Menyerahnya Jepang menimbulkan kekosongan kekuasaan di Indonesia.",
+"is_active": true
+},
+{
+"code": "SEJ-027",
+"category": "Sejarah Pancasila",
+"difficulty": "sulit",
+"question": "Dalam sejarahnya, Soekarno menyebut dasar negara yang diusulkannya dengan istilah ...",
+"options": [
+"Staatsfundamentalnorm",
+"Philosophische grondslag",
+"Grundnorm",
+"Rechtsstaat"
+],
+"correct_index": 1,
+"explanation": "Istilah itu berarti dasar filsafat bagi negara merdeka.",
+"is_active": true
+},
+{
+"code": "SEJ-028",
+"category": "Sejarah Pancasila",
+"difficulty": "sulit",
+"question": "Kaidah fundamental negara dalam teori Nawiasky disebut ...",
+"options": [
+"Staatsfundamentalnorm",
+"Grundnorm",
+"Verordnung",
+"Autonome Satzung"
+],
+"correct_index": 0,
+"explanation": "Notonagoro menerapkan istilah ini pada Pancasila.",
+"is_active": true
+},
+{
+"code": "SEJ-029",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Kata Pancasila dalam arti harfiah menurut bahasa Sanskerta adalah ...",
+"options": [
+"lima negara",
+"lima hak",
+"lima pemimpin",
+"lima dasar"
+],
+"correct_index": 3,
+"explanation": "Panca = lima dan sila = dasar.",
+"is_active": true
+},
+{
+"code": "SEJ-030",
+"category": "Sejarah Pancasila",
+"difficulty": "sulit",
+"question": "Konferensi yang mendahului pengakuan kedaulatan dan lahirnya Konstitusi RIS adalah ...",
+"options": [
+"Konferensi Asia Afrika",
+"Perundingan Linggarjati",
+"Konferensi Meja Bundar",
+"Perundingan Renville"
+],
+"correct_index": 2,
+"explanation": "KMB berlangsung di Den Haag pada 1949.",
+"is_active": true
+},
+{
+"code": "SEJ-031",
+"category": "Sejarah Pancasila",
+"difficulty": "sedang",
+"question": "Hari libur nasional Hari Lahir Pancasila ditetapkan oleh Presiden ...",
+"options": [
+"Soeharto",
+"Joko Widodo",
+"Abdurrahman Wahid",
+"Susilo Bambang Yudhoyono"
+],
+"correct_index": 1,
+"explanation": "Keppres Nomor 24 Tahun 2016 ditandatangani pada masa Presiden Joko Widodo.",
+"is_active": true
+},
+{
+"code": "BPU-001",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "BPUPKI adalah singkatan dari ...",
+"options": [
+"Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia",
+"Badan Pelaksana Urusan Persiapan Kemerdekaan Indonesia",
+"Badan Perumus Undang-undang Persiapan Kemerdekaan Indonesia",
+"Badan Pembela Usaha-usaha Perjuangan Kemerdekaan Indonesia"
+],
+"correct_index": 0,
+"explanation": "BPUPKI dalam bahasa Jepang disebut Dokuritsu Junbi Chosakai.",
+"is_active": true
+},
+{
+"code": "BPU-002",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Nama BPUPKI dalam bahasa Jepang adalah ...",
+"options": [
+"Dokuritsu Junbi Iinkai",
+"Jawa Hokokai",
+"Chuo Sangi In",
+"Dokuritsu Junbi Chosakai"
+],
+"correct_index": 3,
+"explanation": "Dokuritsu Junbi Iinkai adalah nama PPKI.",
+"is_active": true
+},
+{
+"code": "BPU-003",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "Ketua BPUPKI adalah ...",
+"options": [
+"Soekarno",
+"Mohammad Hatta",
+"dr. K.R.T. Radjiman Wedyodiningrat",
+"Soepomo"
+],
+"correct_index": 2,
+"explanation": "Radjiman memimpin sidang dan mengajukan pertanyaan tentang dasar negara.",
+"is_active": true
+},
+{
+"code": "BPU-004",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Wakil ketua BPUPKI dari pihak Jepang adalah ...",
+"options": [
+"Kumakichi Harada",
+"Ichibangase Yosio",
+"Hisaichi Terauchi",
+"Tadashi Maeda"
+],
+"correct_index": 1,
+"explanation": "R.P. Soeroso menjadi wakil ketua dari pihak Indonesia.",
+"is_active": true
+},
+{
+"code": "BPU-005",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Pembentukan BPUPKI diumumkan pada 1 Maret 1945 oleh ...",
+"options": [
+"Letnan Jenderal Kumakichi Harada",
+"Kuniaki Koiso",
+"Hisaichi Terauchi",
+"Hideki Tojo"
+],
+"correct_index": 0,
+"explanation": "Harada adalah panglima Tentara ke-16 Jepang di Jawa.",
+"is_active": true
+},
+{
+"code": "BPU-006",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Upacara pembukaan BPUPKI berlangsung pada tanggal ...",
+"options": [
+"1 Maret 1945",
+"22 Juni 1945",
+"7 Agustus 1945",
+"28 Mei 1945"
+],
+"correct_index": 3,
+"explanation": "Sidang pertama dimulai sehari setelahnya.",
+"is_active": true
+},
+{
+"code": "BPU-007",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "Sidang pertama BPUPKI berlangsung pada ...",
+"options": [
+"10 - 17 Juli 1945",
+"22 Juni 1945",
+"29 Mei - 1 Juni 1945",
+"7 - 9 Agustus 1945"
+],
+"correct_index": 2,
+"explanation": "Sidang pertama membahas dasar negara.",
+"is_active": true
+},
+{
+"code": "BPU-008",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "Sidang kedua BPUPKI berlangsung pada ...",
+"options": [
+"29 Mei - 1 Juni 1945",
+"10 - 17 Juli 1945",
+"22 Juni 1945",
+"18 Agustus 1945"
+],
+"correct_index": 1,
+"explanation": "Sidang kedua membahas bentuk negara, wilayah, dan rancangan UUD.",
+"is_active": true
+},
+{
+"code": "BPU-009",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Gedung tempat BPUPKI bersidang sekarang dikenal sebagai ...",
+"options": [
+"Gedung Pancasila",
+"Gedung Sate",
+"Gedung Merdeka",
+"Istana Merdeka"
+],
+"correct_index": 0,
+"explanation": "Gedung itu dahulu bernama Chuo Sangi In dan terletak di Jalan Pejambon, Jakarta.",
+"is_active": true
+},
+{
+"code": "BPU-010",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Pertanyaan pembuka sidang BPUPKI oleh dr. Radjiman berkaitan dengan ...",
+"options": [
+"jumlah wilayah provinsi",
+"lagu kebangsaan",
+"bendera negara",
+"dasar negara Indonesia merdeka"
+],
+"correct_index": 3,
+"explanation": "Pertanyaan itu mendorong para anggota menyampaikan gagasan dasar negara.",
+"is_active": true
+},
+{
+"code": "BPU-011",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "Pembicara dengan gagasan lima asas pada 29 Mei 1945 adalah ...",
+"options": [
+"Soepomo",
+"Agus Salim",
+"Mohammad Yamin",
+"Wahid Hasyim"
+],
+"correct_index": 2,
+"explanation": "Yamin mengusulkan Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, dan Kesejahteraan Rakyat.",
+"is_active": true
+},
+{
+"code": "BPU-012",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "Gagasan negara integralistik disampaikan pada sidang BPUPKI oleh ...",
+"options": [
+"Mohammad Yamin",
+"Soepomo",
+"Soekarno",
+"A.A. Maramis"
+],
+"correct_index": 1,
+"explanation": "Soepomo berpidato pada 31 Mei 1945.",
+"is_active": true
+},
+{
+"code": "BPU-013",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Soepomo menyampaikan pidatonya pada tanggal ...",
+"options": [
+"31 Mei 1945",
+"29 Mei 1945",
+"1 Juni 1945",
+"22 Juni 1945"
+],
+"correct_index": 0,
+"explanation": "Pidato itu berisi lima prinsip negara integralistik.",
+"is_active": true
+},
+{
+"code": "BPU-014",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Dalam sidang kedua BPUPKI, pemungutan suara tentang bentuk negara menghasilkan pilihan ...",
+"options": [
+"kerajaan",
+"federasi",
+"kesultanan",
+"republik"
+],
+"correct_index": 3,
+"explanation": "Mayoritas anggota memilih bentuk republik.",
+"is_active": true
+},
+{
+"code": "BPU-015",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Ketua Panitia Perancang Undang-Undang Dasar dalam BPUPKI adalah ...",
+"options": [
+"Mohammad Hatta",
+"Soepomo",
+"Soekarno",
+"Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Soepomo memimpin panitia kecil perancang UUD di bawahnya.",
+"is_active": true
+},
+{
+"code": "BPU-016",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Panitia Ekonomi dan Keuangan dalam sidang kedua BPUPKI diketuai oleh ...",
+"options": [
+"Soekarno",
+"Mohammad Hatta",
+"Soepomo",
+"Abikoesno Tjokrosoejoso"
+],
+"correct_index": 1,
+"explanation": "Hatta dikenal sebagai ahli ekonomi dan tokoh koperasi.",
+"is_active": true
+},
+{
+"code": "BPU-017",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Panitia Pembelaan Tanah Air dalam sidang kedua BPUPKI diketuai oleh ...",
+"options": [
+"Abikoesno Tjokrosoejoso",
+"Mohammad Hatta",
+"Wahid Hasyim",
+"Ahmad Soebardjo"
+],
+"correct_index": 0,
+"explanation": "Panitia ini membahas pertahanan negara.",
+"is_active": true
+},
+{
+"code": "BPU-018",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Tanggal rancangan undang-undang dasar diterima dalam sidang kedua BPUPKI adalah ...",
+"options": [
+"10 Juli 1945",
+"14 Juli 1945",
+"18 Agustus 1945",
+"16 Juli 1945"
+],
+"correct_index": 3,
+"explanation": "Sidang ditutup pada 17 Juli 1945.",
+"is_active": true
+},
+{
+"code": "BPU-019",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Anggota BPUPKI dari pihak Jepang ...",
+"options": [
+"menjadi ketua sidang",
+"memiliki hak veto",
+"tidak memiliki hak suara",
+"bertugas merumuskan pasal"
+],
+"correct_index": 2,
+"explanation": "Mereka hadir sebagai pengamat.",
+"is_active": true
+},
+{
+"code": "BPU-020",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Pengumuman nama-nama anggota BPUPKI bertepatan dengan hari ulang tahun ...",
+"options": [
+"Perdana Menteri Koiso",
+"Kaisar Hirohito",
+"Kemerdekaan Jepang",
+"Ratu Wilhelmina"
+],
+"correct_index": 1,
+"explanation": "Hari ulang tahun Kaisar disebut Tencosetsu, jatuh pada 29 April.",
+"is_active": true
+},
+{
+"code": "BPU-021",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Tokoh yang menyampaikan keberatan terhadap tujuh kata dalam sidang kedua BPUPKI adalah ...",
+"options": [
+"Johannes Latuharhary",
+"Mohammad Hatta",
+"Soepomo",
+"A.A. Maramis"
+],
+"correct_index": 0,
+"explanation": "Latuharhary mewakili kekhawatiran golongan non-Islam.",
+"is_active": true
+},
+{
+"code": "BPU-022",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Pidato Soekarno pada 1 Juni 1945 menguraikan lima dasar yang pertama adalah ...",
+"options": [
+"Ketuhanan yang berkebudayaan",
+"Mufakat atau demokrasi",
+"Kesejahteraan sosial",
+"Kebangsaan Indonesia"
+],
+"correct_index": 3,
+"explanation": "Ketuhanan yang berkebudayaan adalah dasar terakhir dalam urutan Soekarno.",
+"is_active": true
+},
+{
+"code": "BPU-023",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Dalam pidato 1 Juni 1945 Soekarno menyatakan Pancasila dapat diperas menjadi Ekasila yaitu ...",
+"options": [
+"musyawarah",
+"persatuan",
+"gotong royong",
+"kemanusiaan"
+],
+"correct_index": 2,
+"explanation": "Trisila adalah sosio-nasionalisme, sosio-demokrasi, dan ketuhanan.",
+"is_active": true
+},
+{
+"code": "BPU-024",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Trisila dalam pidato Soekarno terdiri atas sosio-nasionalisme, sosio-demokrasi, dan ...",
+"options": [
+"gotong royong",
+"ketuhanan",
+"keadilan sosial",
+"kemanusiaan"
+],
+"correct_index": 1,
+"explanation": "Trisila merupakan perasan dari lima dasar usulan Soekarno.",
+"is_active": true
+},
+{
+"code": "BPU-025",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Pada pidato 1 Juni 1945, dasar kelima menurut Soekarno adalah ...",
+"options": [
+"Ketuhanan yang berkebudayaan",
+"Kebangsaan Indonesia",
+"Kesejahteraan sosial",
+"Internasionalisme"
+],
+"correct_index": 0,
+"explanation": "Soekarno menempatkan ketuhanan sebagai dasar terakhir.",
+"is_active": true
+},
+{
+"code": "BPU-026",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Lima prinsip Soepomo meliputi persatuan, kekeluargaan, keseimbangan lahir batin, musyawarah, dan ...",
+"options": [
+"kebangsaan",
+"kemerdekaan",
+"kesejahteraan sosial",
+"keadilan rakyat"
+],
+"correct_index": 3,
+"explanation": "Prinsip itu dikemukakan dalam pidato 31 Mei 1945.",
+"is_active": true
+},
+{
+"code": "BPU-027",
+"category": "BPUPKI",
+"difficulty": "mudah",
+"question": "BPUPKI dibentuk oleh pemerintah militer ...",
+"options": [
+"Belanda",
+"Inggris",
+"Jepang",
+"Amerika Serikat"
+],
+"correct_index": 2,
+"explanation": "Pembentukannya merupakan tindak lanjut janji kemerdekaan Jepang.",
+"is_active": true
+},
+{
+"code": "BPU-028",
+"category": "BPUPKI",
+"difficulty": "sulit",
+"question": "Setelah sidang pertama, panitia kecil yang menghimpun usul anggota diketuai oleh ...",
+"options": [
+"Mohammad Yamin",
+"Soekarno",
+"Radjiman Wedyodiningrat",
+"Soepomo"
+],
+"correct_index": 1,
+"explanation": "Panitia kecil dikenal sebagai Panitia Delapan.",
+"is_active": true
+},
+{
+"code": "BPU-029",
+"category": "BPUPKI",
+"difficulty": "sedang",
+"question": "Anggota BPUPKI berkumpul sebanyak 38 orang pada 22 Juni 1945 untuk ...",
+"options": [
+"membentuk Panitia Sembilan",
+"memilih presiden",
+"menyatakan proklamasi",
+"membubarkan PPKI"
+],
+"correct_index": 0,
+"explanation": "Panitia Sembilan lahir dari pertemuan tersebut.",
+"is_active": true
+},
+{
+"code": "PPK-001",
+"category": "PPKI",
+"difficulty": "mudah",
+"question": "PPKI adalah singkatan dari ...",
+"options": [
+"Panitia Pelaksana Kemerdekaan Indonesia",
+"Perkumpulan Perjuangan Kemerdekaan Indonesia",
+"Panitia Perumus Konstitusi Indonesia",
+"Panitia Persiapan Kemerdekaan Indonesia"
+],
+"correct_index": 3,
+"explanation": "PPKI dibentuk untuk menggantikan BPUPKI.",
+"is_active": true
+},
+{
+"code": "PPK-002",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "PPKI dibentuk pada tanggal ...",
+"options": [
+"1 Maret 1945",
+"28 Mei 1945",
+"7 Agustus 1945",
+"17 Agustus 1945"
+],
+"correct_index": 2,
+"explanation": "Pada tanggal itu BPUPKI dibubarkan.",
+"is_active": true
+},
+{
+"code": "PPK-003",
+"category": "PPKI",
+"difficulty": "mudah",
+"question": "Ketua PPKI adalah ...",
+"options": [
+"Mohammad Hatta",
+"Soekarno",
+"Radjiman Wedyodiningrat",
+"Soepomo"
+],
+"correct_index": 1,
+"explanation": "Mohammad Hatta menjadi wakil ketua.",
+"is_active": true
+},
+{
+"code": "PPK-004",
+"category": "PPKI",
+"difficulty": "mudah",
+"question": "Wakil ketua PPKI adalah ...",
+"options": [
+"Mohammad Hatta",
+"Ahmad Soebardjo",
+"Agus Salim",
+"Mohammad Yamin"
+],
+"correct_index": 0,
+"explanation": "Soekarno dan Hatta kemudian menjadi Presiden dan Wakil Presiden.",
+"is_active": true
+},
+{
+"code": "PPK-005",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Jumlah anggota PPKI pada saat dibentuk adalah ...",
+"options": [
+"9 orang",
+"38 orang",
+"60 orang",
+"21 orang"
+],
+"correct_index": 3,
+"explanation": "Jumlah itu kemudian bertambah dengan anggota baru tanpa sepengetahuan Jepang.",
+"is_active": true
+},
+{
+"code": "PPK-006",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Sidang pertama PPKI diadakan pada tanggal ...",
+"options": [
+"17 Agustus 1945",
+"19 Agustus 1945",
+"18 Agustus 1945",
+"22 Agustus 1945"
+],
+"correct_index": 2,
+"explanation": "Sidang mengesahkan UUD 1945.",
+"is_active": true
+},
+{
+"code": "PPK-007",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Salah satu keputusan sidang PPKI 18 Agustus 1945 adalah ...",
+"options": [
+"membentuk Panitia Sembilan",
+"memilih Presiden dan Wakil Presiden",
+"menyatakan proklamasi",
+"membubarkan KNIP"
+],
+"correct_index": 1,
+"explanation": "Soekarno dan Hatta dipilih sebagai Presiden dan Wakil Presiden.",
+"is_active": true
+},
+{
+"code": "PPK-008",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Sidang kedua PPKI pada 19 Agustus 1945 membagi wilayah Indonesia menjadi ...",
+"options": [
+"8 provinsi",
+"5 provinsi",
+"12 provinsi",
+"3 provinsi"
+],
+"correct_index": 0,
+"explanation": "Sidang juga menetapkan 12 kementerian.",
+"is_active": true
+},
+{
+"code": "PPK-009",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Sidang kedua PPKI menetapkan jumlah kementerian (departemen) sebanyak ...",
+"options": [
+"8",
+"17",
+"21",
+"12"
+],
+"correct_index": 3,
+"explanation": "Pembagian kementerian dilakukan pada 19 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "PPK-010",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Keputusan sidang PPKI 22 Agustus 1945 antara lain pembentukan ...",
+"options": [
+"BPUPKI dan PETA",
+"TNI dan Polri",
+"KNIP, PNI, dan BKR",
+"MPR dan DPR"
+],
+"correct_index": 2,
+"explanation": "Komite Nasional Indonesia Pusat, Partai Nasional Indonesia, dan Badan Keamanan Rakyat dibentuk.",
+"is_active": true
+},
+{
+"code": "PPK-011",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Sulawesi yang ditetapkan sidang PPKI adalah ...",
+"options": [
+"Teuku Mohammad Hasan",
+"G.S.S.J. Ratulangi",
+"Mr. Latuharhary",
+"Ir. Pangeran Muhammad Noor"
+],
+"correct_index": 1,
+"explanation": "Ratulangi dikenal dengan ajaran Sitou Timou Tumou Tou.",
+"is_active": true
+},
+{
+"code": "PPK-012",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Maluku yang ditetapkan sidang PPKI adalah ...",
+"options": [
+"Johannes Latuharhary",
+"Sam Ratulangi",
+"I Gusti Ketut Pudja",
+"Sutardjo Kartohadikusumo"
+],
+"correct_index": 0,
+"explanation": "Latuharhary juga anggota BPUPKI.",
+"is_active": true
+},
+{
+"code": "PPK-013",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Sunda Kecil adalah ...",
+"options": [
+"Ida Bagus Mantra",
+"Teuku Mohammad Hasan",
+"R. Panji Suroso",
+"I Gusti Ketut Pudja"
+],
+"correct_index": 3,
+"explanation": "Sunda Kecil kini meliputi Bali, NTB, dan NTT.",
+"is_active": true
+},
+{
+"code": "PPK-014",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Kalimantan adalah ...",
+"options": [
+"R.M.T.A. Soerjo",
+"Sutardjo Kartohadikusumo",
+"Ir. Pangeran Muhammad Noor",
+"Mr. Latuharhary"
+],
+"correct_index": 2,
+"explanation": "Beliau juga dikenal sebagai tokoh pengairan.",
+"is_active": true
+},
+{
+"code": "PPK-015",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Sumatra adalah ...",
+"options": [
+"Sutardjo Kartohadikusumo",
+"Teuku Mohammad Hasan",
+"R. Panji Suroso",
+"G.S.S.J. Ratulangi"
+],
+"correct_index": 1,
+"explanation": "Teuku Mohammad Hasan ikut dalam pertemuan pagi 18 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "PPK-016",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Jawa Barat adalah ...",
+"options": [
+"Sutardjo Kartohadikusumo",
+"R. Panji Suroso",
+"R.M.T.A. Soerjo",
+"Teuku Mohammad Hasan"
+],
+"correct_index": 0,
+"explanation": "Pembagian provinsi dilakukan pada sidang 19 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "PPK-017",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Gubernur pertama Jawa Timur adalah ...",
+"options": [
+"Sutardjo Kartohadikusumo",
+"R. Panji Suroso",
+"I Gusti Ketut Pudja",
+"R.M.T.A. Soerjo"
+],
+"correct_index": 3,
+"explanation": "Soerjo menjabat sebagai gubernur pertama Jawa Timur.",
+"is_active": true
+},
+{
+"code": "PPK-018",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Ketua pertama KNIP adalah ...",
+"options": [
+"Sutan Sjahrir",
+"Mohammad Hatta",
+"Kasman Singodimedjo",
+"Soekarno"
+],
+"correct_index": 2,
+"explanation": "KNIP dibentuk berdasarkan keputusan PPKI.",
+"is_active": true
+},
+{
+"code": "PPK-019",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Pertemuan Soekarno, Hatta, dan Radjiman dengan Marsekal Terauchi berlangsung di ...",
+"options": [
+"Tokyo, Jepang",
+"Dalat, Vietnam",
+"Bangkok, Thailand",
+"Manila, Filipina"
+],
+"correct_index": 1,
+"explanation": "Pertemuan itu terjadi pada 9-11 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "PPK-020",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Pemimpin Jepang yang bertemu Soekarno-Hatta di Dalat adalah ...",
+"options": [
+"Marsekal Hisaichi Terauchi",
+"Letjen Kumakichi Harada",
+"Laksamana Tadashi Maeda",
+"Perdana Menteri Koiso"
+],
+"correct_index": 0,
+"explanation": "Terauchi adalah panglima Jepang untuk Asia Tenggara.",
+"is_active": true
+},
+{
+"code": "PPK-021",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Naskah proklamasi diketik oleh ...",
+"options": [
+"Soekarni",
+"Wikana",
+"Chaerul Saleh",
+"Sayuti Melik"
+],
+"correct_index": 3,
+"explanation": "Pengetikan dilakukan setelah naskah tulisan tangan Soekarno disepakati.",
+"is_active": true
+},
+{
+"code": "PPK-022",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Naskah proklamasi disusun di rumah ...",
+"options": [
+"Soekarno",
+"Mohammad Hatta",
+"Laksamana Tadashi Maeda",
+"Ahmad Soebardjo"
+],
+"correct_index": 2,
+"explanation": "Maeda adalah perwira angkatan laut Jepang yang bersimpati pada kemerdekaan.",
+"is_active": true
+},
+{
+"code": "PPK-023",
+"category": "PPKI",
+"difficulty": "mudah",
+"question": "Proklamasi Kemerdekaan Indonesia dibacakan pada tanggal ...",
+"options": [
+"18 Agustus 1945",
+"17 Agustus 1945",
+"1 Juni 1945",
+"28 Oktober 1928"
+],
+"correct_index": 1,
+"explanation": "Proklamasi dibacakan di Jalan Pegangsaan Timur 56.",
+"is_active": true
+},
+{
+"code": "PPK-024",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Proklamasi dibacakan di ...",
+"options": [
+"Jalan Pegangsaan Timur 56, Jakarta",
+"Gedung Pancasila",
+"Lapangan Ikada",
+"Istana Merdeka"
+],
+"correct_index": 0,
+"explanation": "Tempat itu adalah kediaman Soekarno.",
+"is_active": true
+},
+{
+"code": "PPK-025",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Peristiwa Rengasdengklok terjadi pada tanggal ...",
+"options": [
+"15 Agustus 1945",
+"17 Agustus 1945",
+"18 Agustus 1945",
+"16 Agustus 1945"
+],
+"correct_index": 3,
+"explanation": "Golongan muda membawa Soekarno dan Hatta untuk mendesak proklamasi.",
+"is_active": true
+},
+{
+"code": "PPK-026",
+"category": "PPKI",
+"difficulty": "sulit",
+"question": "Tokoh yang menjamin kepada golongan muda bahwa proklamasi akan dilaksanakan 17 Agustus adalah ...",
+"options": [
+"Sayuti Melik",
+"Mohammad Yamin",
+"Ahmad Soebardjo",
+"Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Soebardjo menjemput Soekarno dan Hatta kembali ke Jakarta.",
+"is_active": true
+},
+{
+"code": "PPK-027",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Pada sidang 18 Agustus 1945 PPKI memutuskan bahwa tugas presiden sementara dibantu oleh ...",
+"options": [
+"MPR",
+"Komite Nasional",
+"DPR",
+"Mahkamah Agung"
+],
+"correct_index": 1,
+"explanation": "Komite Nasional kemudian disebut KNIP.",
+"is_active": true
+},
+{
+"code": "PPK-028",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Dasar negara yang disahkan PPKI tercantum dalam ...",
+"options": [
+"alinea keempat Pembukaan UUD 1945",
+"alinea pertama Pembukaan UUD 1945",
+"Pasal 1 UUD 1945",
+"Penjelasan UUD 1945"
+],
+"correct_index": 0,
+"explanation": "Alinea keempat memuat tujuan negara dan dasar negara.",
+"is_active": true
+},
+{
+"code": "PPK-029",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Pada 17 Agustus 1945 kekuasaan Jepang di Indonesia berada dalam keadaan ...",
+"options": [
+"penguatan militer",
+"persatuan dengan Belanda",
+"mobilisasi umum",
+"kekosongan kekuasaan"
+],
+"correct_index": 3,
+"explanation": "Jepang telah menyerah kepada Sekutu pada 15 Agustus.",
+"is_active": true
+},
+{
+"code": "PPK-030",
+"category": "PPKI",
+"difficulty": "sedang",
+"question": "Perubahan rumusan sila pertama dilakukan pada ...",
+"options": [
+"17 Agustus 1945",
+"22 Juni 1945",
+"18 Agustus 1945",
+"1 Juni 1945"
+],
+"correct_index": 2,
+"explanation": "Perubahan dilakukan sebelum sidang PPKI dimulai dan disahkan dalam sidang.",
+"is_active": true
+},
+{
+"code": "PAN-001",
+"category": "Panitia Sembilan",
+"difficulty": "mudah",
+"question": "Panitia Sembilan beranggotakan ...",
+"options": [
+"lima orang",
+"sembilan orang",
+"tujuh orang",
+"sebelas orang"
+],
+"correct_index": 1,
+"explanation": "Anggotanya mewakili golongan kebangsaan dan Islam.",
+"is_active": true
+},
+{
+"code": "PAN-002",
+"category": "Panitia Sembilan",
+"difficulty": "mudah",
+"question": "Ketua Panitia Sembilan adalah ...",
+"options": [
+"Soekarno",
+"Mohammad Hatta",
+"Mohammad Yamin",
+"Agus Salim"
+],
+"correct_index": 0,
+"explanation": "Soekarno memimpin perumusan Piagam Jakarta.",
+"is_active": true
+},
+{
+"code": "PAN-003",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Panitia Sembilan dibentuk pada tanggal ...",
+"options": [
+"29 Mei 1945",
+"1 Juni 1945",
+"18 Agustus 1945",
+"22 Juni 1945"
+],
+"correct_index": 3,
+"explanation": "Panitia dibentuk oleh 38 anggota BPUPKI.",
+"is_active": true
+},
+{
+"code": "PAN-004",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Tugas utama Panitia Sembilan adalah ...",
+"options": [
+"menyusun naskah proklamasi",
+"memilih presiden",
+"merumuskan dasar negara",
+"menetapkan wilayah"
+],
+"correct_index": 2,
+"explanation": "Panitia menjembatani pandangan golongan nasionalis dan Islam.",
+"is_active": true
+},
+{
+"code": "PAN-005",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Satu-satunya anggota Panitia Sembilan yang beragama Kristen adalah ...",
+"options": [
+"Ahmad Soebardjo",
+"A.A. Maramis",
+"Mohammad Yamin",
+"Agus Salim"
+],
+"correct_index": 1,
+"explanation": "Maramis berasal dari Manado.",
+"is_active": true
+},
+{
+"code": "PAN-006",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan dari golongan Islam adalah ...",
+"options": [
+"Abikoesno, Agus Salim, Wahid Hasyim, Abdul Kahar Muzakir",
+"Soekarno, Hatta, Yamin, Soebardjo",
+"Hatta, Maramis, Soebardjo, Yamin",
+"Soepomo, Hatta, Yamin, Agus Salim"
+],
+"correct_index": 0,
+"explanation": "Lima anggota lain mewakili golongan kebangsaan.",
+"is_active": true
+},
+{
+"code": "PAN-007",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan dari golongan kebangsaan adalah ...",
+"options": [
+"Soekarno, Wahid Hasyim, Agus Salim, Hatta, Yamin",
+"Soepomo, Soekarno, Hatta, Maramis, Yamin",
+"Hatta, Abikoesno, Soebardjo, Maramis, Yamin",
+"Soekarno, Hatta, Yamin, Soebardjo, Maramis"
+],
+"correct_index": 3,
+"explanation": "Empat anggota lain berasal dari golongan Islam.",
+"is_active": true
+},
+{
+"code": "PAN-008",
+"category": "Panitia Sembilan",
+"difficulty": "mudah",
+"question": "Hasil kerja Panitia Sembilan dikenal dengan nama ...",
+"options": [
+"Proklamasi",
+"Supersemar",
+"Piagam Jakarta",
+"Dekret Presiden"
+],
+"correct_index": 2,
+"explanation": "Naskah itu dirumuskan pada 22 Juni 1945.",
+"is_active": true
+},
+{
+"code": "PAN-009",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Tokoh yang bukan anggota Panitia Sembilan adalah ...",
+"options": [
+"Wahid Hasyim",
+"Soepomo",
+"Agus Salim",
+"Abdul Kahar Muzakir"
+],
+"correct_index": 1,
+"explanation": "Soepomo berperan dalam perancangan UUD, bukan dalam Panitia Sembilan.",
+"is_active": true
+},
+{
+"code": "PAN-010",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Tokoh yang dijuluki The Grand Old Man dan anggota Panitia Sembilan adalah ...",
+"options": [
+"Agus Salim",
+"Abikoesno Tjokrosoejoso",
+"Wahid Hasyim",
+"Ahmad Soebardjo"
+],
+"correct_index": 0,
+"explanation": "Agus Salim adalah diplomat senior.",
+"is_active": true
+},
+{
+"code": "PAN-011",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Menteri Luar Negeri pertama RI yang juga anggota Panitia Sembilan adalah ...",
+"options": [
+"Agus Salim",
+"Mohammad Yamin",
+"A.A. Maramis",
+"Ahmad Soebardjo"
+],
+"correct_index": 3,
+"explanation": "Soebardjo menjabat pada kabinet pertama 1945.",
+"is_active": true
+},
+{
+"code": "PAN-012",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan yang merupakan putra pendiri Nahdlatul Ulama adalah ...",
+"options": [
+"Abdul Kahar Muzakir",
+"Abikoesno",
+"Wahid Hasyim",
+"Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Ayahnya adalah K.H. Hasyim Asy'ari.",
+"is_active": true
+},
+{
+"code": "PAN-013",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Anggota Panitia Sembilan yang merupakan adik dari H.O.S. Tjokroaminoto adalah ...",
+"options": [
+"Agus Salim",
+"Abikoesno Tjokrosoejoso",
+"Abdul Kahar Muzakir",
+"Wahid Hasyim"
+],
+"correct_index": 1,
+"explanation": "Abikoesno aktif di Partai Syarikat Islam Indonesia.",
+"is_active": true
+},
+{
+"code": "PAN-014",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Anggota Panitia Sembilan yang berasal dari Muhammadiyah dan kemudian menjadi rektor UII adalah ...",
+"options": [
+"Abdul Kahar Muzakir",
+"Wahid Hasyim",
+"Agus Salim",
+"Abikoesno"
+],
+"correct_index": 0,
+"explanation": "Ia lahir di Yogyakarta.",
+"is_active": true
+},
+{
+"code": "PAN-015",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan yang kemudian menjadi Wakil Presiden pertama adalah ...",
+"options": [
+"Agus Salim",
+"Mohammad Yamin",
+"Ahmad Soebardjo",
+"Mohammad Hatta"
+],
+"correct_index": 3,
+"explanation": "Hatta mendampingi Soekarno sebagai Wakil Presiden.",
+"is_active": true
+},
+{
+"code": "PAN-016",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan yang berasal dari Manado adalah ...",
+"options": [
+"Abikoesno",
+"Wahid Hasyim",
+"A.A. Maramis",
+"Mohammad Yamin"
+],
+"correct_index": 2,
+"explanation": "Maramis lahir di Manado pada 1897.",
+"is_active": true
+},
+{
+"code": "PAN-017",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Tokoh yang memberi nama Piagam Jakarta adalah ...",
+"options": [
+"Soekarno",
+"Mohammad Yamin",
+"Hatta",
+"Agus Salim"
+],
+"correct_index": 1,
+"explanation": "Yamin menyebutnya Jakarta Charter.",
+"is_active": true
+},
+{
+"code": "PAN-018",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Istilah gentlemen's agreement untuk Piagam Jakarta disampaikan oleh ...",
+"options": [
+"Soekiman Wirjosandjojo",
+"Soekarno",
+"Mohammad Hatta",
+"Ki Bagus Hadikusumo"
+],
+"correct_index": 0,
+"explanation": "Sebutan itu menggambarkan kesepakatan antargolongan.",
+"is_active": true
+},
+{
+"code": "PAN-019",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Piagam Jakarta ditandatangani oleh ...",
+"options": [
+"seluruh anggota BPUPKI",
+"tiga tokoh golongan muda",
+"anggota PPKI",
+"sembilan anggota Panitia Sembilan"
+],
+"correct_index": 3,
+"explanation": "Penandatanganan dilakukan pada 22 Juni 1945.",
+"is_active": true
+},
+{
+"code": "PAN-020",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Panitia Sembilan merupakan wujud kompromi antara golongan ...",
+"options": [
+"buruh dan tani",
+"muda dan tua",
+"kebangsaan dan Islam",
+"militer dan sipil"
+],
+"correct_index": 2,
+"explanation": "Kompromi ini terwujud dalam rumusan Piagam Jakarta.",
+"is_active": true
+},
+{
+"code": "PAN-021",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Bahan utama yang dibahas Panitia Sembilan adalah ...",
+"options": [
+"Konstitusi Amerika Serikat",
+"pidato Soekarno 1 Juni 1945 dan usul anggota lain",
+"Konstitusi RIS",
+"Piagam PBB"
+],
+"correct_index": 1,
+"explanation": "Dasar negara dirumuskan dari pidato dan usul yang masuk.",
+"is_active": true
+},
+{
+"code": "PAN-022",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Mohammad Yamin selain anggota Panitia Sembilan dikenal sebagai ...",
+"options": [
+"tokoh Sumpah Pemuda",
+"perwira PETA",
+"Gubernur Jawa Tengah",
+"Ketua Mahkamah Agung"
+],
+"correct_index": 0,
+"explanation": "Yamin aktif pada Kongres Pemuda II 1928.",
+"is_active": true
+},
+{
+"code": "PAN-023",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan yang dikenal sebagai Bapak Koperasi Indonesia adalah ...",
+"options": [
+"Mohammad Yamin",
+"Agus Salim",
+"Wahid Hasyim",
+"Mohammad Hatta"
+],
+"correct_index": 3,
+"explanation": "Julukan itu diberikan karena gagasannya tentang koperasi.",
+"is_active": true
+},
+{
+"code": "PAN-024",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Panitia Sembilan terdiri dari wakil dua golongan, yaitu golongan Islam sebanyak ...",
+"options": [
+"dua orang",
+"tiga orang",
+"empat orang",
+"lima orang"
+],
+"correct_index": 2,
+"explanation": "Lima anggota lainnya dari golongan kebangsaan.",
+"is_active": true
+},
+{
+"code": "PAN-025",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Pertemuan yang membentuk Panitia Sembilan dihadiri oleh ...",
+"options": [
+"seluruh anggota PPKI",
+"38 anggota BPUPKI",
+"9 anggota PETA",
+"21 anggota PPKI"
+],
+"correct_index": 1,
+"explanation": "Mereka berkumpul di Jakarta pada 22 Juni 1945.",
+"is_active": true
+},
+{
+"code": "PAN-026",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Anggota Panitia Sembilan yang pernah menjadi Menteri Pendidikan dan Kebudayaan adalah ...",
+"options": [
+"Mohammad Yamin",
+"Mohammad Hatta",
+"Wahid Hasyim",
+"Agus Salim"
+],
+"correct_index": 0,
+"explanation": "Yamin menjabat pada pertengahan 1950-an.",
+"is_active": true
+},
+{
+"code": "PAN-027",
+"category": "Panitia Sembilan",
+"difficulty": "sulit",
+"question": "Anggota Panitia Sembilan yang pernah menjabat Menteri Agama adalah ...",
+"options": [
+"Agus Salim",
+"Abikoesno",
+"Maramis",
+"Wahid Hasyim"
+],
+"correct_index": 3,
+"explanation": "Wahid Hasyim wafat pada 1953.",
+"is_active": true
+},
+{
+"code": "PAN-028",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan lulusan hukum dari Leiden yang berasal dari Karawang adalah ...",
+"options": [
+"Mohammad Yamin",
+"Abikoesno",
+"Ahmad Soebardjo",
+"Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Soebardjo lahir di Teluk Jambe.",
+"is_active": true
+},
+{
+"code": "PAN-029",
+"category": "Panitia Sembilan",
+"difficulty": "sedang",
+"question": "Tokoh Panitia Sembilan yang lahir di Koto Gadang, Sumatra Barat adalah ...",
+"options": [
+"Mohammad Yamin",
+"Agus Salim",
+"Mohammad Hatta",
+"Abdul Kahar Muzakir"
+],
+"correct_index": 1,
+"explanation": "Agus Salim lahir pada 1884.",
+"is_active": true
+},
+{
+"code": "PIA-001",
+"category": "Piagam Jakarta",
+"difficulty": "mudah",
+"question": "Nama lain Piagam Jakarta adalah ...",
+"options": [
+"Jakarta Charter",
+"Magna Carta",
+"Atlantic Charter",
+"Bill of Rights"
+],
+"correct_index": 0,
+"explanation": "Nama ini diberikan oleh Mohammad Yamin.",
+"is_active": true
+},
+{
+"code": "PIA-002",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Sila pertama dalam Piagam Jakarta berbunyi ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Ketuhanan yang berkebudayaan",
+"Kebangsaan Indonesia",
+"Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya"
+],
+"correct_index": 3,
+"explanation": "Tujuh kata dalam rumusan itu kemudian dihapus.",
+"is_active": true
+},
+{
+"code": "PIA-003",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Jumlah kata yang dihapus dari sila pertama Piagam Jakarta adalah ...",
+"options": [
+"tiga kata",
+"lima kata",
+"tujuh kata",
+"sembilan kata"
+],
+"correct_index": 2,
+"explanation": "Kata yang dihapus adalah \"dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\".",
+"is_active": true
+},
+{
+"code": "PIA-004",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Rumusan sila pertama yang disahkan PPKI berbunyi ...",
+"options": [
+"Ketuhanan yang berkebudayaan",
+"Ketuhanan Yang Maha Esa",
+"Peri Ketuhanan",
+"Ketuhanan dan kemanusiaan"
+],
+"correct_index": 1,
+"explanation": "Rumusan ini bertahan hingga kini.",
+"is_active": true
+},
+{
+"code": "PIA-005",
+"category": "Piagam Jakarta",
+"difficulty": "sulit",
+"question": "Pesan keberatan atas tujuh kata dalam sila pertama sampai kepada Hatta melalui ...",
+"options": [
+"seorang perwira angkatan laut Jepang",
+"perwakilan Belanda",
+"utusan Tiongkok",
+"pemuda Rengasdengklok"
+],
+"correct_index": 0,
+"explanation": "Hatta menceritakan hal itu dalam catatannya.",
+"is_active": true
+},
+{
+"code": "PIA-006",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Tokoh yang mengusulkan penghapusan tujuh kata dalam sidang PPKI adalah ...",
+"options": [
+"Soekarno",
+"Mohammad Yamin",
+"Agus Salim",
+"Mohammad Hatta"
+],
+"correct_index": 3,
+"explanation": "Usulan disepakati setelah pertemuan dengan tokoh Islam.",
+"is_active": true
+},
+{
+"code": "PIA-007",
+"category": "Piagam Jakarta",
+"difficulty": "sulit",
+"question": "Tokoh Islam yang diajak berunding Hatta sebelum sidang PPKI 18 Agustus 1945 adalah ...",
+"options": [
+"H.O.S. Tjokroaminoto",
+"Moh. Natsir",
+"Ki Bagus Hadikusumo",
+"Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Hadir pula Wahid Hasyim, Kasman Singodimedjo, dan Teuku Mohammad Hasan.",
+"is_active": true
+},
+{
+"code": "PIA-008",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Sila kedua dalam Piagam Jakarta berbunyi ...",
+"options": [
+"Perikemanusiaan",
+"Kemanusiaan yang adil dan beradab",
+"Internasionalisme",
+"Peri Kemanusiaan"
+],
+"correct_index": 1,
+"explanation": "Rumusan sila kedua sama dengan rumusan akhir.",
+"is_active": true
+},
+{
+"code": "PIA-009",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Sila kelima dalam Piagam Jakarta berbunyi ...",
+"options": [
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kesejahteraan sosial",
+"Keadilan rakyat",
+"Kesejahteraan Rakyat"
+],
+"correct_index": 0,
+"explanation": "Rumusan sila kelima sama dengan rumusan akhir.",
+"is_active": true
+},
+{
+"code": "PIA-010",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Dalam Piagam Jakarta sila ketiga berbunyi ...",
+"options": [
+"Kebangsaan Indonesia",
+"Peri Kebangsaan",
+"Persatuan",
+"Persatuan Indonesia"
+],
+"correct_index": 3,
+"explanation": "Sila ketiga tidak berubah.",
+"is_active": true
+},
+{
+"code": "PIA-011",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Piagam Jakarta menjadi dasar penyusunan ...",
+"options": [
+"Naskah Proklamasi",
+"Konstitusi RIS",
+"Pembukaan UUD 1945",
+"Supersemar"
+],
+"correct_index": 2,
+"explanation": "Pembukaan UUD 1945 disusun dari naskah tersebut dengan perubahan.",
+"is_active": true
+},
+{
+"code": "PIA-012",
+"category": "Piagam Jakarta",
+"difficulty": "sulit",
+"question": "Dekret Presiden 5 Juli 1959 menyatakan Piagam Jakarta ...",
+"options": [
+"dibatalkan sepenuhnya",
+"menjiwai UUD 1945 dan merupakan satu rangkaian kesatuan dengan UUD 1945",
+"menjadi pasal baru UUD 1945",
+"diganti Piagam PBB"
+],
+"correct_index": 1,
+"explanation": "Pernyataan itu terdapat dalam dekret.",
+"is_active": true
+},
+{
+"code": "PIA-013",
+"category": "Piagam Jakarta",
+"difficulty": "mudah",
+"question": "Piagam Jakarta dirumuskan pada tanggal ...",
+"options": [
+"22 Juni 1945",
+"1 Juni 1945",
+"17 Agustus 1945",
+"18 Agustus 1945"
+],
+"correct_index": 0,
+"explanation": "Piagam Jakarta lahir sebelum proklamasi.",
+"is_active": true
+},
+{
+"code": "PIA-014",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Piagam Jakarta dihasilkan oleh ...",
+"options": [
+"PPKI",
+"KNIP",
+"Konstituante",
+"Panitia Sembilan"
+],
+"correct_index": 3,
+"explanation": "Panitia ini diketuai Soekarno.",
+"is_active": true
+},
+{
+"code": "PIA-015",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Salah satu alasan perubahan sila pertama adalah ...",
+"options": [
+"permintaan Belanda",
+"keputusan Jepang",
+"menjaga persatuan seluruh bangsa Indonesia",
+"hasil pemilu"
+],
+"correct_index": 2,
+"explanation": "Perubahan disepakati demi persatuan.",
+"is_active": true
+},
+{
+"code": "PIA-016",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Pancasila dalam Pembukaan UUD 1945 terdapat pada alinea ...",
+"options": [
+"pertama",
+"keempat",
+"kedua",
+"ketiga"
+],
+"correct_index": 1,
+"explanation": "Alinea keempat memuat dasar negara.",
+"is_active": true
+},
+{
+"code": "PIA-017",
+"category": "Piagam Jakarta",
+"difficulty": "mudah",
+"question": "\"Kemerdekaan ialah hak segala bangsa\" terdapat pada alinea ...",
+"options": [
+"pertama Pembukaan UUD 1945",
+"kedua Pembukaan UUD 1945",
+"ketiga Pembukaan UUD 1945",
+"keempat Pembukaan UUD 1945"
+],
+"correct_index": 0,
+"explanation": "Alinea pertama menegaskan penolakan terhadap penjajahan.",
+"is_active": true
+},
+{
+"code": "PIA-018",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Pernyataan \"Atas berkat rahmat Allah Yang Maha Kuasa\" terdapat pada alinea ...",
+"options": [
+"pertama Pembukaan UUD 1945",
+"kedua Pembukaan UUD 1945",
+"keempat Pembukaan UUD 1945",
+"ketiga Pembukaan UUD 1945"
+],
+"correct_index": 3,
+"explanation": "Alinea ketiga menyatakan kemerdekaan sebagai berkat Tuhan.",
+"is_active": true
+},
+{
+"code": "PIA-019",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Pembukaan UUD 1945 terdiri dari ... alinea",
+"options": [
+"tiga",
+"lima",
+"empat",
+"enam"
+],
+"correct_index": 2,
+"explanation": "Alinea keempat memuat Pancasila.",
+"is_active": true
+},
+{
+"code": "PIA-020",
+"category": "Piagam Jakarta",
+"difficulty": "sulit",
+"question": "Pada sidang BPUPKI, tujuh kata dalam Piagam Jakarta dipersoalkan oleh ...",
+"options": [
+"Wahid Hasyim",
+"Johannes Latuharhary",
+"Agus Salim",
+"Abikoesno"
+],
+"correct_index": 1,
+"explanation": "Keberatan itu disampaikan pada 10 Juli 1945.",
+"is_active": true
+},
+{
+"code": "PIA-021",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Piagam Jakarta disebut sebagai rancangan ...",
+"options": [
+"pembukaan hukum dasar",
+"lagu kebangsaan",
+"lambang negara",
+"naskah proklamasi"
+],
+"correct_index": 0,
+"explanation": "Naskah itu menjadi cikal bakal Pembukaan UUD 1945.",
+"is_active": true
+},
+{
+"code": "PIA-022",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Tujuh kata dalam sila pertama Piagam Jakarta berkaitan dengan syariat ...",
+"options": [
+"Kristen",
+"Hindu",
+"Buddha",
+"Islam"
+],
+"correct_index": 3,
+"explanation": "Frasa itu berbunyi dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya.",
+"is_active": true
+},
+{
+"code": "PIA-023",
+"category": "Piagam Jakarta",
+"difficulty": "sulit",
+"question": "Dalam rumusan Piagam Jakarta, sila keempat berbunyi ...",
+"options": [
+"Mufakat atau demokrasi",
+"Peri Kerakyatan",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+"Musyawarah mufakat"
+],
+"correct_index": 2,
+"explanation": "Rumusannya sama dengan rumusan akhir.",
+"is_active": true
+},
+{
+"code": "PIA-024",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Perubahan sila pertama dilakukan untuk menanggapi keberatan wakil dari ...",
+"options": [
+"wilayah Indonesia bagian barat",
+"wilayah Indonesia bagian timur",
+"kalangan militer",
+"golongan muda"
+],
+"correct_index": 1,
+"explanation": "Keberatan disampaikan melalui seorang perwira Jepang.",
+"is_active": true
+},
+{
+"code": "PIA-025",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Setelah perubahan, sila pertama berarti pengakuan terhadap ...",
+"options": [
+"Tuhan Yang Maha Esa bagi seluruh pemeluk agama",
+"satu agama tertentu saja",
+"ketiadaan agama",
+"hanya agama mayoritas"
+],
+"correct_index": 0,
+"explanation": "Rumusan itu bersifat inklusif.",
+"is_active": true
+},
+{
+"code": "PIA-026",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Piagam Jakarta lahir dalam suasana pembahasan ...",
+"options": [
+"pembagian provinsi",
+"pembentukan kabinet",
+"pemilihan umum",
+"dasar negara"
+],
+"correct_index": 3,
+"explanation": "Naskahnya mencakup rumusan dasar negara.",
+"is_active": true
+},
+{
+"code": "PIA-027",
+"category": "Piagam Jakarta",
+"difficulty": "sulit",
+"question": "Dekret Presiden yang menyebut Piagam Jakarta dikeluarkan oleh ...",
+"options": [
+"Mohammad Hatta",
+"Soeharto",
+"Soekarno",
+"Abdurrahman Wahid"
+],
+"correct_index": 2,
+"explanation": "Dekret itu dikeluarkan pada 5 Juli 1959.",
+"is_active": true
+},
+{
+"code": "PIA-028",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Piagam Jakarta berisi rancangan pembukaan yang antara lain memuat ...",
+"options": [
+"jumlah menteri",
+"pernyataan kemerdekaan dan dasar negara",
+"daftar provinsi",
+"anggaran negara"
+],
+"correct_index": 1,
+"explanation": "Isinya kemudian dikembangkan menjadi Pembukaan UUD 1945.",
+"is_active": true
+},
+{
+"code": "PIA-029",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Tujuan perubahan rumusan sila pertama adalah ...",
+"options": [
+"menjaga keutuhan bangsa",
+"mengganti bentuk negara",
+"memperluas wilayah",
+"menghapus Pancasila"
+],
+"correct_index": 0,
+"explanation": "Perubahan itu merupakan kompromi demi persatuan.",
+"is_active": true
+},
+{
+"code": "PIA-030",
+"category": "Piagam Jakarta",
+"difficulty": "sedang",
+"question": "Piagam Jakarta disusun sebelum proklamasi, yaitu sekitar ... minggu",
+"options": [
+"dua",
+"empat",
+"dua belas",
+"delapan"
+],
+"correct_index": 3,
+"explanation": "Piagam Jakarta 22 Juni, proklamasi 17 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "TOK-001",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "mudah",
+"question": "Presiden pertama Republik Indonesia adalah ...",
+"options": [
+"Mohammad Hatta",
+"Soeharto",
+"Soekarno",
+"Mohammad Yamin"
+],
+"correct_index": 2,
+"explanation": "Soekarno dipilih PPKI pada 18 Agustus 1945.",
+"is_active": true
+},
+{
+"code": "TOK-002",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "mudah",
+"question": "Soekarno lahir di kota ...",
+"options": [
+"Blitar",
+"Surabaya",
+"Bandung",
+"Yogyakarta"
+],
+"correct_index": 1,
+"explanation": "Soekarno lahir pada 6 Juni 1901 di Surabaya.",
+"is_active": true
+},
+{
+"code": "TOK-003",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Partai yang didirikan Soekarno pada 1927 adalah ...",
+"options": [
+"Partai Nasional Indonesia",
+"Partai Komunis Indonesia",
+"Sarekat Islam",
+"Indische Partij"
+],
+"correct_index": 0,
+"explanation": "PNI didirikan di Bandung.",
+"is_active": true
+},
+{
+"code": "TOK-004",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "mudah",
+"question": "Wakil Presiden pertama Republik Indonesia adalah ...",
+"options": [
+"Agus Salim",
+"Mohammad Yamin",
+"Soepomo",
+"Mohammad Hatta"
+],
+"correct_index": 3,
+"explanation": "Hatta mendampingi Soekarno.",
+"is_active": true
+},
+{
+"code": "TOK-005",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Mohammad Hatta lahir di ...",
+"options": [
+"Padang",
+"Medan",
+"Bukittinggi",
+"Palembang"
+],
+"correct_index": 2,
+"explanation": "Hatta lahir pada 12 Agustus 1902.",
+"is_active": true
+},
+{
+"code": "TOK-006",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Julukan untuk Mohammad Hatta adalah ...",
+"options": [
+"Bapak Pendidikan Nasional",
+"Bapak Koperasi Indonesia",
+"Bapak Pers Nasional",
+"Bapak Pembangunan"
+],
+"correct_index": 1,
+"explanation": "Hatta mengembangkan gagasan koperasi sebagai sokoguru ekonomi.",
+"is_active": true
+},
+{
+"code": "TOK-007",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Organisasi mahasiswa Indonesia di Belanda yang pernah dipimpin Hatta adalah ...",
+"options": [
+"Perhimpunan Indonesia",
+"Budi Utomo",
+"Jong Java",
+"Indische Vereeniging saja"
+],
+"correct_index": 0,
+"explanation": "Hatta menjadi ketua pada 1926-1930.",
+"is_active": true
+},
+{
+"code": "TOK-008",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Tokoh yang mengusulkan lima asas: Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, dan Kesejahteraan Rakyat adalah ...",
+"options": [
+"Soepomo",
+"Soekarno",
+"Hatta",
+"Mohammad Yamin"
+],
+"correct_index": 3,
+"explanation": "Usulan disampaikan pada 29 Mei 1945.",
+"is_active": true
+},
+{
+"code": "TOK-009",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Mohammad Yamin lahir di ...",
+"options": [
+"Bukittinggi",
+"Koto Gadang",
+"Talawi, Sawahlunto",
+"Padang Panjang"
+],
+"correct_index": 2,
+"explanation": "Daerah itu berada di Sumatra Barat.",
+"is_active": true
+},
+{
+"code": "TOK-010",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Tokoh yang dikenal sebagai ahli hukum adat dan mengusulkan negara integralistik adalah ...",
+"options": [
+"Mohammad Yamin",
+"Soepomo",
+"Agus Salim",
+"Wahid Hasyim"
+],
+"correct_index": 1,
+"explanation": "Soepomo menempuh pendidikan hukum di Leiden.",
+"is_active": true
+},
+{
+"code": "TOK-011",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Jabatan Soepomo dalam kabinet pertama Republik Indonesia adalah ...",
+"options": [
+"Menteri Kehakiman",
+"Menteri Luar Negeri",
+"Menteri Agama",
+"Menteri Keuangan"
+],
+"correct_index": 0,
+"explanation": "Soepomo wafat pada 1958.",
+"is_active": true
+},
+{
+"code": "TOK-012",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Soepomo lahir di ...",
+"options": [
+"Surakarta",
+"Magelang",
+"Madiun",
+"Sukoharjo"
+],
+"correct_index": 3,
+"explanation": "Soepomo lahir pada 22 Januari 1903.",
+"is_active": true
+},
+{
+"code": "TOK-013",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "mudah",
+"question": "Menteri Luar Negeri pertama Republik Indonesia adalah ...",
+"options": [
+"Agus Salim",
+"Mohammad Yamin",
+"Ahmad Soebardjo",
+"Sutan Sjahrir"
+],
+"correct_index": 2,
+"explanation": "Soebardjo juga anggota Panitia Sembilan.",
+"is_active": true
+},
+{
+"code": "TOK-014",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Agus Salim lahir di ...",
+"options": [
+"Bukittinggi",
+"Koto Gadang, Agam",
+"Talawi",
+"Padang"
+],
+"correct_index": 1,
+"explanation": "Agus Salim lahir pada 8 Oktober 1884.",
+"is_active": true
+},
+{
+"code": "TOK-015",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Agus Salim dijuluki ...",
+"options": [
+"The Grand Old Man",
+"The Smiling General",
+"The Old Fox",
+"The Peacemaker"
+],
+"correct_index": 0,
+"explanation": "Julukan itu mencerminkan wibawa dan kemampuan diplomasinya.",
+"is_active": true
+},
+{
+"code": "TOK-016",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Agus Salim menguasai banyak bahasa asing dan dikenal sebagai ...",
+"options": [
+"panglima perang",
+"ahli geologi",
+"arsitek",
+"diplomat dan jurnalis"
+],
+"correct_index": 3,
+"explanation": "Ia juga aktif di Sarekat Islam.",
+"is_active": true
+},
+{
+"code": "TOK-017",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Anggota Panitia Sembilan yang mewakili golongan Kristen adalah ...",
+"options": [
+"Abikoesno",
+"Soebardjo",
+"A.A. Maramis",
+"Hatta"
+],
+"correct_index": 2,
+"explanation": "Maramis berasal dari Manado, Sulawesi Utara.",
+"is_active": true
+},
+{
+"code": "TOK-018",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "A.A. Maramis pernah menjabat sebagai ...",
+"options": [
+"Menteri Agama",
+"Menteri Keuangan",
+"Menteri Kehakiman",
+"Menteri Pertahanan"
+],
+"correct_index": 1,
+"explanation": "Ia memegang jabatan itu pada masa awal Republik.",
+"is_active": true
+},
+{
+"code": "TOK-019",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Wahid Hasyim lahir di ...",
+"options": [
+"Jombang",
+"Surabaya",
+"Yogyakarta",
+"Semarang"
+],
+"correct_index": 0,
+"explanation": "Ia lahir di lingkungan pesantren Tebuireng.",
+"is_active": true
+},
+{
+"code": "TOK-020",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Putra Wahid Hasyim yang kemudian menjadi Presiden RI adalah ...",
+"options": [
+"Megawati Soekarnoputri",
+"Bacharuddin Jusuf Habibie",
+"Susilo Bambang Yudhoyono",
+"Abdurrahman Wahid"
+],
+"correct_index": 3,
+"explanation": "Abdurrahman Wahid dikenal sebagai Gus Dur.",
+"is_active": true
+},
+{
+"code": "TOK-021",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Ayah Wahid Hasyim, pendiri Nahdlatul Ulama, adalah ...",
+"options": [
+"K.H. Ahmad Dahlan",
+"H.O.S. Tjokroaminoto",
+"K.H. Hasyim Asy'ari",
+"K.H. Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Hasyim Asy'ari mendirikan NU pada 1926.",
+"is_active": true
+},
+{
+"code": "TOK-022",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Abdul Kahar Muzakir lahir di ...",
+"options": [
+"Jombang",
+"Yogyakarta",
+"Karawang",
+"Manado"
+],
+"correct_index": 1,
+"explanation": "Ia kemudian menjadi rektor Universitas Islam Indonesia.",
+"is_active": true
+},
+{
+"code": "TOK-023",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Abdul Kahar Muzakir aktif dalam organisasi ...",
+"options": [
+"Muhammadiyah",
+"Nahdlatul Ulama",
+"Persis",
+"Al-Irsyad"
+],
+"correct_index": 0,
+"explanation": "Ia dikenal sebagai pendidik.",
+"is_active": true
+},
+{
+"code": "TOK-024",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Abikoesno Tjokrosoejoso tergabung dalam partai ...",
+"options": [
+"Partai Nasional Indonesia",
+"Partai Katolik",
+"Partai Komunis Indonesia",
+"Partai Syarikat Islam Indonesia"
+],
+"correct_index": 3,
+"explanation": "Ia adik H.O.S. Tjokroaminoto.",
+"is_active": true
+},
+{
+"code": "TOK-025",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "mudah",
+"question": "Tokoh yang berpidato tanpa teks pada 1 Juni 1945 adalah ...",
+"options": [
+"Mohammad Yamin",
+"Soepomo",
+"Soekarno",
+"Agus Salim"
+],
+"correct_index": 2,
+"explanation": "Pidato itu mengemukakan lima dasar negara.",
+"is_active": true
+},
+{
+"code": "TOK-026",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Tokoh yang menjadi guru politik Soekarno di Surabaya adalah ...",
+"options": [
+"Ki Hajar Dewantara",
+"H.O.S. Tjokroaminoto",
+"Douwes Dekker",
+"Tan Malaka"
+],
+"correct_index": 1,
+"explanation": "Soekarno pernah tinggal di rumah Tjokroaminoto.",
+"is_active": true
+},
+{
+"code": "TOK-027",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Tokoh Kongres Pemuda 1928 yang menjadi anggota Panitia Sembilan adalah ...",
+"options": [
+"Mohammad Yamin",
+"Ahmad Soebardjo",
+"Wahid Hasyim",
+"A.A. Maramis"
+],
+"correct_index": 0,
+"explanation": "Yamin berperan dalam perumusan Sumpah Pemuda.",
+"is_active": true
+},
+{
+"code": "TOK-028",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Tokoh yang bertugas sebagai ketua BPUPKI dan berasal dari dunia kedokteran adalah ...",
+"options": [
+"dr. Soetomo",
+"dr. Cipto Mangunkusumo",
+"dr. Wahidin Soedirohoesodo",
+"dr. Radjiman Wedyodiningrat"
+],
+"correct_index": 3,
+"explanation": "Radjiman juga dikenal sebagai tokoh Budi Utomo.",
+"is_active": true
+},
+{
+"code": "TOK-029",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Tokoh yang bertemu Hatta pada pagi 18 Agustus 1945 dan kemudian menjadi Ketua KNIP adalah ...",
+"options": [
+"Ki Bagus Hadikusumo",
+"Wahid Hasyim",
+"Kasman Singodimedjo",
+"Teuku Mohammad Hasan"
+],
+"correct_index": 2,
+"explanation": "Kasman adalah tokoh Muhammadiyah.",
+"is_active": true
+},
+{
+"code": "TOK-030",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Ketua Muhammadiyah yang ikut dalam pertemuan pagi 18 Agustus 1945 adalah ...",
+"options": [
+"K.H. Mas Mansur",
+"Ki Bagus Hadikusumo",
+"K.H. Ahmad Dahlan",
+"Abdul Kahar Muzakir"
+],
+"correct_index": 1,
+"explanation": "Ia ikut berunding mengenai rumusan sila pertama.",
+"is_active": true
+},
+{
+"code": "TOK-031",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Gubernur Sumatra pertama yang ikut berunding pada 18 Agustus 1945 adalah ...",
+"options": [
+"Teuku Mohammad Hasan",
+"Sutan Sjahrir",
+"Abdul Kahar Muzakir",
+"Soebardjo"
+],
+"correct_index": 0,
+"explanation": "Ia berasal dari Aceh.",
+"is_active": true
+},
+{
+"code": "TOK-032",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Soekarno dijuluki penyambung lidah rakyat dalam ...",
+"options": [
+"pidato 1 Juni 1945",
+"pledoi Indonesia Menggugat",
+"naskah Proklamasi",
+"buku otobiografi yang ditulis bersama Cindy Adams"
+],
+"correct_index": 3,
+"explanation": "Judul buku itu memuat julukan tersebut.",
+"is_active": true
+},
+{
+"code": "TOK-033",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Pledoi Soekarno di Pengadilan Landraad Bandung pada 1930 berjudul ...",
+"options": [
+"Mencapai Indonesia Merdeka",
+"Di Bawah Bendera Revolusi",
+"Indonesia Menggugat",
+"Sarinah"
+],
+"correct_index": 2,
+"explanation": "Pledoi itu membela diri dari tuduhan subversi.",
+"is_active": true
+},
+{
+"code": "TOK-034",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sulit",
+"question": "Tokoh yang ikut menyusun naskah proklamasi di rumah Maeda selain Soekarno dan Hatta adalah ...",
+"options": [
+"Mohammad Yamin",
+"Ahmad Soebardjo",
+"Agus Salim",
+"Soepomo"
+],
+"correct_index": 1,
+"explanation": "Soebardjo dan Soekarni juga hadir sebagai saksi.",
+"is_active": true
+},
+{
+"code": "TOK-035",
+"category": "Tokoh Perumus Pancasila",
+"difficulty": "sedang",
+"question": "Pemimpin yang memimpin Panitia Sembilan dan PPKI adalah ...",
+"options": [
+"Soekarno",
+"Hatta",
+"Yamin",
+"Agus Salim"
+],
+"correct_index": 0,
+"explanation": "Soekarno memimpin kedua lembaga tersebut.",
+"is_active": true
+},
+{
+"code": "MKN-001",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Bunyi sila pertama Pancasila adalah ...",
+"options": [
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Ketuhanan Yang Maha Esa"
+],
+"correct_index": 3,
+"explanation": "Sila pertama dilambangkan bintang.",
+"is_active": true
+},
+{
+"code": "MKN-002",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Bunyi sila kedua Pancasila adalah ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+],
+"correct_index": 2,
+"explanation": "Sila kedua dilambangkan rantai.",
+"is_active": true
+},
+{
+"code": "MKN-003",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Bunyi sila ketiga Pancasila adalah ...",
+"options": [
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 1,
+"explanation": "Sila ketiga dilambangkan pohon beringin.",
+"is_active": true
+},
+{
+"code": "MKN-004",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Bunyi sila keempat Pancasila adalah ...",
+"options": [
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 0,
+"explanation": "Sila keempat dilambangkan kepala banteng.",
+"is_active": true
+},
+{
+"code": "MKN-005",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Bunyi sila kelima Pancasila adalah ...",
+"options": [
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Kemanusiaan yang adil dan beradab",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 3,
+"explanation": "Sila kelima dilambangkan padi dan kapas.",
+"is_active": true
+},
+{
+"code": "MKN-006",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Lambang sila pertama dalam Garuda Pancasila adalah ...",
+"options": [
+"rantai",
+"pohon beringin",
+"bintang",
+"kepala banteng"
+],
+"correct_index": 2,
+"explanation": "Bintang berlatar hitam terdapat pada perisai.",
+"is_active": true
+},
+{
+"code": "MKN-007",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Lambang sila kedua dalam Garuda Pancasila adalah ...",
+"options": [
+"bintang",
+"rantai",
+"padi dan kapas",
+"pohon beringin"
+],
+"correct_index": 1,
+"explanation": "Rantai terdiri dari mata rantai persegi dan lingkaran.",
+"is_active": true
+},
+{
+"code": "MKN-008",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Lambang sila ketiga dalam Garuda Pancasila adalah ...",
+"options": [
+"pohon beringin",
+"kepala banteng",
+"padi dan kapas",
+"bintang"
+],
+"correct_index": 0,
+"explanation": "Beringin melambangkan persatuan yang menaungi.",
+"is_active": true
+},
+{
+"code": "MKN-009",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Lambang sila keempat dalam Garuda Pancasila adalah ...",
+"options": [
+"pohon beringin",
+"rantai",
+"padi dan kapas",
+"kepala banteng"
+],
+"correct_index": 3,
+"explanation": "Banteng melambangkan kekuatan rakyat.",
+"is_active": true
+},
+{
+"code": "MKN-010",
+"category": "Makna Setiap Sila",
+"difficulty": "mudah",
+"question": "Lambang sila kelima dalam Garuda Pancasila adalah ...",
+"options": [
+"kepala banteng",
+"bintang",
+"padi dan kapas",
+"rantai"
+],
+"correct_index": 2,
+"explanation": "Padi dan kapas melambangkan pangan dan sandang.",
+"is_active": true
+},
+{
+"code": "MKN-011",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Rantai yang terdiri dari mata rantai persegi dan lingkaran melambangkan ...",
+"options": [
+"pemimpin dan rakyat",
+"laki-laki dan perempuan",
+"pusat dan daerah",
+"negara dan agama"
+],
+"correct_index": 1,
+"explanation": "Rantai itu menggambarkan generasi berkelanjutan.",
+"is_active": true
+},
+{
+"code": "MKN-012",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Jumlah bulu pada sayap Garuda Pancasila adalah ...",
+"options": [
+"17",
+"8",
+"19",
+"45"
+],
+"correct_index": 0,
+"explanation": "Angka 17-8-19-45 melambangkan tanggal proklamasi.",
+"is_active": true
+},
+{
+"code": "MKN-013",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Jumlah bulu pada ekor Garuda Pancasila adalah ...",
+"options": [
+"17",
+"19",
+"45",
+"8"
+],
+"correct_index": 3,
+"explanation": "Bulu ekor berjumlah delapan.",
+"is_active": true
+},
+{
+"code": "MKN-014",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Jumlah bulu pada pangkal ekor Garuda Pancasila adalah ...",
+"options": [
+"8",
+"17",
+"19",
+"45"
+],
+"correct_index": 2,
+"explanation": "Jumlah itu merupakan bagian dari 17-8-1945.",
+"is_active": true
+},
+{
+"code": "MKN-015",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Jumlah bulu pada leher Garuda Pancasila adalah ...",
+"options": [
+"8",
+"45",
+"17",
+"19"
+],
+"correct_index": 1,
+"explanation": "Angka 45 menunjuk tahun 1945.",
+"is_active": true
+},
+{
+"code": "MKN-016",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Semboyan yang dicengkeram Garuda Pancasila adalah ...",
+"options": [
+"Bhinneka Tunggal Ika",
+"Tut Wuri Handayani",
+"Merdeka atau Mati",
+"Jalesveva Jayamahe"
+],
+"correct_index": 0,
+"explanation": "Artinya berbeda-beda tetapi tetap satu.",
+"is_active": true
+},
+{
+"code": "MKN-017",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Sila Ketuhanan Yang Maha Esa mengandung makna ...",
+"options": [
+"kewajiban satu agama",
+"pemisahan negara dan rakyat",
+"penghapusan hak",
+"pengakuan adanya Tuhan dan kebebasan beragama"
+],
+"correct_index": 3,
+"explanation": "Sila ini menjamin kebebasan beribadah.",
+"is_active": true
+},
+{
+"code": "MKN-018",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Sila Kemanusiaan yang adil dan beradab mengandung makna ...",
+"options": [
+"mengutamakan golongan sendiri",
+"membatasi hak orang lain",
+"memperlakukan manusia sesuai martabatnya",
+"menolak kerja sama internasional"
+],
+"correct_index": 2,
+"explanation": "Sila ini menjunjung tinggi hak asasi manusia.",
+"is_active": true
+},
+{
+"code": "MKN-019",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Sila Persatuan Indonesia mengandung makna ...",
+"options": [
+"menyeragamkan budaya",
+"mengutamakan kepentingan bangsa di atas golongan",
+"menolak perbedaan",
+"mengutamakan suku mayoritas"
+],
+"correct_index": 1,
+"explanation": "Persatuan tidak berarti keseragaman.",
+"is_active": true
+},
+{
+"code": "MKN-020",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Sila keempat mengandung makna pengambilan keputusan melalui ...",
+"options": [
+"musyawarah untuk mufakat",
+"keputusan pemimpin tunggal",
+"undian",
+"kekuatan massa"
+],
+"correct_index": 0,
+"explanation": "Musyawarah dipimpin oleh hikmat kebijaksanaan.",
+"is_active": true
+},
+{
+"code": "MKN-021",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Sila Keadilan sosial bagi seluruh rakyat Indonesia mengandung makna ...",
+"options": [
+"keuntungan bagi pemodal",
+"kebebasan tanpa batas",
+"kekuasaan satu golongan",
+"pemerataan kesejahteraan"
+],
+"correct_index": 3,
+"explanation": "Sila ini menjadi tujuan akhir kehidupan bernegara.",
+"is_active": true
+},
+{
+"code": "MKN-022",
+"category": "Makna Setiap Sila",
+"difficulty": "sulit",
+"question": "Susunan sila Pancasila menurut Notonagoro bersifat ...",
+"options": [
+"linear",
+"acak",
+"hierarkis piramidal",
+"terpisah"
+],
+"correct_index": 2,
+"explanation": "Sila-sila saling mengisi dan saling meliputi.",
+"is_active": true
+},
+{
+"code": "MKN-023",
+"category": "Makna Setiap Sila",
+"difficulty": "sulit",
+"question": "Sila-sila Pancasila merupakan satu kesatuan yang ...",
+"options": [
+"berdiri sendiri",
+"bulat dan utuh",
+"dapat dipisahkan",
+"saling bertentangan"
+],
+"correct_index": 1,
+"explanation": "Setiap sila dijiwai sila lainnya.",
+"is_active": true
+},
+{
+"code": "MKN-024",
+"category": "Makna Setiap Sila",
+"difficulty": "sulit",
+"question": "Dalam Ekasila Soekarno, kelima sila diperas menjadi ...",
+"options": [
+"gotong royong",
+"musyawarah",
+"persatuan",
+"ketuhanan"
+],
+"correct_index": 0,
+"explanation": "Gotong royong adalah ciri budaya Indonesia.",
+"is_active": true
+},
+{
+"code": "MKN-025",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Makna kata hikmat kebijaksanaan dalam sila keempat adalah ...",
+"options": [
+"suara terbanyak",
+"kekuasaan pemimpin",
+"keputusan cepat",
+"pemikiran yang jernih dan bertanggung jawab"
+],
+"correct_index": 3,
+"explanation": "Pemimpin diharapkan bertindak dengan akal sehat.",
+"is_active": true
+},
+{
+"code": "MKN-026",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Padi pada lambang sila kelima melambangkan ...",
+"options": [
+"kekayaan alam",
+"hasil industri",
+"kebutuhan pangan",
+"kekuatan militer"
+],
+"correct_index": 2,
+"explanation": "Kapas melambangkan kebutuhan sandang.",
+"is_active": true
+},
+{
+"code": "MKN-027",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Kepala banteng pada lambang sila keempat melambangkan ...",
+"options": [
+"kepemimpinan raja",
+"kekuatan rakyat",
+"kekayaan negara",
+"perdamaian dunia"
+],
+"correct_index": 1,
+"explanation": "Banteng adalah hewan sosial yang suka berkumpul.",
+"is_active": true
+},
+{
+"code": "MKN-028",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Pohon beringin pada lambang sila ketiga melambangkan ...",
+"options": [
+"perlindungan dan persatuan",
+"kekayaan alam",
+"kemandirian ekonomi",
+"kekuasaan raja"
+],
+"correct_index": 0,
+"explanation": "Akar beringin yang menjalar melambangkan kebhinekaan.",
+"is_active": true
+},
+{
+"code": "MKN-029",
+"category": "Makna Setiap Sila",
+"difficulty": "sulit",
+"question": "Bintang pada perisai Garuda Pancasila berwarna ...",
+"options": [
+"perak di atas latar merah",
+"merah di atas latar putih",
+"emas di atas latar biru",
+"emas di atas latar hitam"
+],
+"correct_index": 3,
+"explanation": "Warna itu melambangkan cahaya ketuhanan.",
+"is_active": true
+},
+{
+"code": "MKN-030",
+"category": "Makna Setiap Sila",
+"difficulty": "sedang",
+"question": "Warna latar perisai pada kepala banteng adalah ...",
+"options": [
+"hitam",
+"kuning",
+"merah",
+"hijau"
+],
+"correct_index": 2,
+"explanation": "Kuadran sila keempat berlatar merah.",
+"is_active": true
+},
+{
+"code": "FUN-001",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "mudah",
+"question": "Kedudukan Pancasila yang utama bagi negara Indonesia adalah sebagai ...",
+"options": [
+"lambang daerah",
+"dasar negara",
+"lagu wajib",
+"hari besar"
+],
+"correct_index": 1,
+"explanation": "Pancasila menjadi landasan penyelenggaraan negara.",
+"is_active": true
+},
+{
+"code": "FUN-002",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "mudah",
+"question": "Pancasila sebagai pandangan hidup bangsa berarti Pancasila menjadi ...",
+"options": [
+"pedoman sikap dan perilaku",
+"aturan perdagangan",
+"pedoman olahraga",
+"tata cara upacara"
+],
+"correct_index": 0,
+"explanation": "Pandangan hidup memberi arah dalam menyelesaikan persoalan hidup.",
+"is_active": true
+},
+{
+"code": "FUN-003",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila disebut sumber dari segala sumber hukum negara berdasarkan ...",
+"options": [
+"UU Nomor 8 Tahun 1985",
+"Perpres Nomor 7 Tahun 2018",
+"Keppres Nomor 24 Tahun 2016",
+"UU Nomor 12 Tahun 2011"
+],
+"correct_index": 3,
+"explanation": "Pasal 2 undang-undang itu menyebut Pancasila sebagai sumber segala sumber hukum negara.",
+"is_active": true
+},
+{
+"code": "FUN-004",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Dalam teori norma Hans Kelsen, norma dasar disebut ...",
+"options": [
+"Staatsfundamentalnorm",
+"Verordnung",
+"Grundnorm",
+"Formell Gesetz"
+],
+"correct_index": 2,
+"explanation": "Nawiasky menyebut norma dasar negara sebagai Staatsfundamentalnorm.",
+"is_active": true
+},
+{
+"code": "FUN-005",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai staatsfundamentalnorm berarti Pancasila adalah ...",
+"options": [
+"peraturan daerah",
+"pokok kaidah negara yang fundamental",
+"keputusan menteri",
+"norma kesopanan"
+],
+"correct_index": 1,
+"explanation": "Pancasila menjadi sumber bagi norma hukum di bawahnya.",
+"is_active": true
+},
+{
+"code": "FUN-006",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Ideologi terbuka berarti ...",
+"options": [
+"nilai dasar tetap, penjabaran dapat berkembang",
+"nilai dasar boleh diganti kapan saja",
+"menolak seluruh pengaruh asing",
+"tidak boleh ditafsirkan"
+],
+"correct_index": 0,
+"explanation": "Keterbukaan menyangkut penjabaran, bukan nilai dasar.",
+"is_active": true
+},
+{
+"code": "FUN-007",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Nilai dasar Pancasila bersifat ...",
+"options": [
+"berubah setiap pemilu",
+"bergantung pemerintah",
+"sama dengan peraturan daerah",
+"tetap dan tidak berubah"
+],
+"correct_index": 3,
+"explanation": "Nilai dasar adalah inti kelima sila.",
+"is_active": true
+},
+{
+"code": "FUN-008",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Nilai instrumental Pancasila terdapat dalam ...",
+"options": [
+"adat istiadat saja",
+"pidato kenegaraan saja",
+"UUD 1945 dan peraturan perundang-undangan",
+"syair lagu daerah"
+],
+"correct_index": 2,
+"explanation": "Nilai instrumental menjabarkan nilai dasar.",
+"is_active": true
+},
+{
+"code": "FUN-009",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Nilai praksis Pancasila terwujud dalam ...",
+"options": [
+"isi Pembukaan UUD",
+"perilaku sehari-hari",
+"teks proklamasi",
+"lambang negara"
+],
+"correct_index": 1,
+"explanation": "Nilai praksis adalah pelaksanaan nilai dalam kehidupan nyata.",
+"is_active": true
+},
+{
+"code": "FUN-010",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "mudah",
+"question": "Pancasila sebagai ideologi negara berfungsi untuk ...",
+"options": [
+"mempersatukan bangsa",
+"menyeragamkan agama",
+"menghapus budaya daerah",
+"membatasi hak pilih"
+],
+"correct_index": 0,
+"explanation": "Ideologi memberi arah dan tujuan bersama.",
+"is_active": true
+},
+{
+"code": "FUN-011",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai perjanjian luhur berarti Pancasila ...",
+"options": [
+"ditetapkan sepihak oleh penjajah",
+"hanya berlaku bagi pemerintah",
+"hanya berlaku saat upacara",
+"disepakati bersama oleh seluruh komponen bangsa"
+],
+"correct_index": 3,
+"explanation": "Kesepakatan itu dicapai melalui proses panjang di BPUPKI dan PPKI.",
+"is_active": true
+},
+{
+"code": "FUN-012",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai kepribadian bangsa berarti Pancasila ...",
+"options": [
+"meniru bangsa lain",
+"hanya milik satu suku",
+"menjadi ciri khas bangsa Indonesia",
+"hanya berlaku di sekolah"
+],
+"correct_index": 2,
+"explanation": "Nilai-nilainya bersumber dari budaya bangsa.",
+"is_active": true
+},
+{
+"code": "FUN-013",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sulit",
+"question": "Menurut Notonagoro, Pancasila merupakan ...",
+"options": [
+"hukum adat",
+"pokok kaidah negara yang fundamental",
+"peraturan pemerintah",
+"kebijakan partai"
+],
+"correct_index": 1,
+"explanation": "Notonagoro menerapkan teori Nawiasky pada Pancasila.",
+"is_active": true
+},
+{
+"code": "FUN-014",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Weltanschauung dalam konteks Pancasila berarti ...",
+"options": [
+"pandangan dunia atau pandangan hidup",
+"perjanjian dagang",
+"bentuk pemerintahan",
+"pembagian kekuasaan"
+],
+"correct_index": 0,
+"explanation": "Istilah ini sering dipakai bersama way of life.",
+"is_active": true
+},
+{
+"code": "FUN-015",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai tujuan bangsa berarti ...",
+"options": [
+"Pancasila harus diganti",
+"Pancasila hanya cita-cita masa lalu",
+"tujuan negara tidak diatur",
+"nilai-nilai Pancasila ingin diwujudkan dalam kehidupan bernegara"
+],
+"correct_index": 3,
+"explanation": "Tujuan itu termuat dalam Pembukaan UUD 1945.",
+"is_active": true
+},
+{
+"code": "FUN-016",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai paradigma pembangunan berarti pembangunan harus ...",
+"options": [
+"mengutamakan keuntungan saja",
+"mengabaikan lingkungan",
+"selaras dengan nilai-nilai Pancasila",
+"mengutamakan satu daerah"
+],
+"correct_index": 2,
+"explanation": "Pembangunan mencakup aspek manusia, ekonomi, dan budaya.",
+"is_active": true
+},
+{
+"code": "FUN-017",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Salah satu fungsi dasar negara adalah ...",
+"options": [
+"sumber pajak",
+"sumber nilai dan sumber hukum",
+"sumber anggaran",
+"sumber sengketa"
+],
+"correct_index": 1,
+"explanation": "Dasar negara melandasi pembentukan peraturan.",
+"is_active": true
+},
+{
+"code": "FUN-018",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila berbeda dengan liberalisme karena Pancasila ...",
+"options": [
+"menyeimbangkan kepentingan individu dan masyarakat",
+"menolak hak individu",
+"menolak masyarakat",
+"menolak peran negara sama sekali"
+],
+"correct_index": 0,
+"explanation": "Pancasila menekankan keseimbangan hak dan kewajiban.",
+"is_active": true
+},
+{
+"code": "FUN-019",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai ideologi nasional bersifat ...",
+"options": [
+"eksklusif bagi satu golongan",
+"tertutup",
+"tidak dapat dijelaskan",
+"inklusif terhadap keberagaman"
+],
+"correct_index": 3,
+"explanation": "Pancasila lahir dari kesepakatan berbagai golongan.",
+"is_active": true
+},
+{
+"code": "FUN-020",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "mudah",
+"question": "Semboyan negara Indonesia adalah ...",
+"options": [
+"Tut Wuri Handayani",
+"Merdeka atau Mati",
+"Bhinneka Tunggal Ika",
+"Satyam Eva Jayate"
+],
+"correct_index": 2,
+"explanation": "Semboyan itu sejalan dengan semangat persatuan dalam Pancasila.",
+"is_active": true
+},
+{
+"code": "FUN-021",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai etika politik mengharuskan penyelenggara negara untuk ...",
+"options": [
+"mengutamakan kerabat",
+"bertindak jujur dan bertanggung jawab",
+"menutupi kesalahan",
+"menghindari pengawasan"
+],
+"correct_index": 1,
+"explanation": "Etika politik menjaga kepercayaan publik.",
+"is_active": true
+},
+{
+"code": "FUN-022",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai ilmu pengetahuan berarti Pancasila dapat ...",
+"options": [
+"dikaji secara sistematis dan ilmiah",
+"dihapalkan tanpa dipahami",
+"diganti kapan saja",
+"diwariskan tanpa kajian"
+],
+"correct_index": 0,
+"explanation": "Kajian ilmiah memperkaya pemahaman.",
+"is_active": true
+},
+{
+"code": "FUN-023",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Kedudukan Pancasila dalam hierarki peraturan perundang-undangan adalah sebagai ...",
+"options": [
+"peraturan daerah",
+"peraturan menteri",
+"keputusan presiden",
+"sumber segala sumber hukum"
+],
+"correct_index": 3,
+"explanation": "Pancasila tidak setingkat dengan peraturan tertentu.",
+"is_active": true
+},
+{
+"code": "FUN-024",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sulit",
+"question": "Fungsi Pancasila sebagai jiwa bangsa berarti Pancasila ...",
+"options": [
+"hanya lambang negara",
+"hanya mata pelajaran",
+"menjiwai seluruh kehidupan bangsa",
+"hanya hari peringatan"
+],
+"correct_index": 2,
+"explanation": "Jiwa bangsa menjadi sumber semangat kolektif.",
+"is_active": true
+},
+{
+"code": "FUN-025",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai dasar negara ditegaskan pada ...",
+"options": [
+"alinea kedua Pembukaan UUD 1945",
+"alinea keempat Pembukaan UUD 1945",
+"Pasal 33 UUD 1945",
+"Pasal 1 UUD 1945"
+],
+"correct_index": 1,
+"explanation": "Rumusan lima sila terdapat pada alinea itu.",
+"is_active": true
+},
+{
+"code": "FUN-026",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila menjadi dasar bagi bentuk negara ...",
+"options": [
+"kesatuan berbentuk republik",
+"federasi",
+"kerajaan",
+"khilafah"
+],
+"correct_index": 0,
+"explanation": "Pasal 1 UUD 1945 menyebut Indonesia negara kesatuan berbentuk republik.",
+"is_active": true
+},
+{
+"code": "FUN-027",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila menjamin kebebasan beragama sebagaimana dinyatakan dalam ...",
+"options": [
+"Pasal 33 UUD 1945",
+"Pasal 1 UUD 1945",
+"Pasal 36 UUD 1945",
+"Pasal 29 UUD 1945"
+],
+"correct_index": 3,
+"explanation": "Pasal 29 menjamin kemerdekaan memeluk agama dan beribadat.",
+"is_active": true
+},
+{
+"code": "FUN-028",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sulit",
+"question": "Ekonomi Indonesia yang berlandaskan Pancasila diatur dalam ...",
+"options": [
+"Pasal 29 UUD 1945",
+"Pasal 27 UUD 1945",
+"Pasal 33 UUD 1945",
+"Pasal 31 UUD 1945"
+],
+"correct_index": 2,
+"explanation": "Pasal 33 mengatur perekonomian berdasar asas kekeluargaan.",
+"is_active": true
+},
+{
+"code": "FUN-029",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Pancasila sebagai pemersatu bangsa diperkuat oleh ...",
+"options": [
+"Dekret 1959",
+"Bhinneka Tunggal Ika",
+"Konstituante",
+"Perjanjian Renville"
+],
+"correct_index": 1,
+"explanation": "Keduanya menjadi ciri persatuan dalam keberagaman.",
+"is_active": true
+},
+{
+"code": "FUN-030",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Penggunaan Pancasila untuk memilah warga ke dalam kelompok tertentu ...",
+"options": [
+"bertentangan dengan semangat Pancasila",
+"sesuai Pancasila",
+"diperintahkan Pancasila",
+"diwajibkan Pancasila"
+],
+"correct_index": 0,
+"explanation": "Pancasila menjunjung kesetaraan warga negara.",
+"is_active": true
+},
+{
+"code": "FUN-031",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sedang",
+"question": "Ideologi yang memutlakkan individu disebut ...",
+"options": [
+"Pancasila",
+"gotong royong",
+"musyawarah",
+"liberalisme"
+],
+"correct_index": 3,
+"explanation": "Pancasila tidak memutlakkan individu maupun kolektif.",
+"is_active": true
+},
+{
+"code": "FUN-032",
+"category": "Fungsi dan Kedudukan Pancasila",
+"difficulty": "sulit",
+"question": "Pancasila sering disebut falsafah negara karena ...",
+"options": [
+"hanya berisi aturan teknis",
+"hanya dipakai pengadilan",
+"menjadi dasar berpikir dalam penyelenggaraan negara",
+"hanya dipakai militer"
+],
+"correct_index": 2,
+"explanation": "Falsafah negara berkaitan dengan dasar filosofis.",
+"is_active": true
+},
+{
+"code": "PEN-001",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Menghormati teman yang beribadah sesuai agamanya mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 1,
+"explanation": "Toleransi beragama adalah pengamalan sila pertama.",
+"is_active": true
+},
+{
+"code": "PEN-002",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Tidak memaksakan agama kepada orang lain mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 0,
+"explanation": "Kebebasan beragama dijamin sila pertama.",
+"is_active": true
+},
+{
+"code": "PEN-003",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Beribadah sesuai agama dan kepercayaan masing-masing mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Ketuhanan Yang Maha Esa"
+],
+"correct_index": 3,
+"explanation": "Ibadah adalah wujud ketakwaan.",
+"is_active": true
+},
+{
+"code": "PEN-004",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Membantu korban bencana tanpa membedakan latar belakang mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia"
+],
+"correct_index": 2,
+"explanation": "Kepedulian pada sesama adalah nilai kemanusiaan.",
+"is_active": true
+},
+{
+"code": "PEN-005",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Tidak melakukan perundungan terhadap teman mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Ketuhanan Yang Maha Esa",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 1,
+"explanation": "Perundungan melanggar martabat manusia.",
+"is_active": true
+},
+{
+"code": "PEN-006",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Menjunjung tinggi hak asasi manusia mencerminkan sila ...",
+"options": [
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 0,
+"explanation": "HAM menjadi inti sila kedua.",
+"is_active": true
+},
+{
+"code": "PEN-007",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Tidak membeda-bedakan perlakuan berdasarkan suku atau ras mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Kemanusiaan yang adil dan beradab"
+],
+"correct_index": 3,
+"explanation": "Sikap ini menjunjung kesetaraan manusia.",
+"is_active": true
+},
+{
+"code": "PEN-008",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Menolak perbuatan sewenang-wenang terhadap sesama mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 2,
+"explanation": "Sila kedua melarang perlakuan tidak adil.",
+"is_active": true
+},
+{
+"code": "PEN-009",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Menggunakan produk dalam negeri mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 1,
+"explanation": "Cinta tanah air termasuk dalam sila ketiga.",
+"is_active": true
+},
+{
+"code": "PEN-010",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Mengikuti upacara bendera dengan khidmat mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Ketuhanan Yang Maha Esa",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 0,
+"explanation": "Upacara menumbuhkan rasa cinta tanah air.",
+"is_active": true
+},
+{
+"code": "PEN-011",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Mengutamakan kepentingan bangsa di atas kepentingan golongan mencerminkan sila ...",
+"options": [
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Ketuhanan Yang Maha Esa",
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia"
+],
+"correct_index": 3,
+"explanation": "Persatuan menjadi prioritas dalam sila ketiga.",
+"is_active": true
+},
+{
+"code": "PEN-012",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Bergaul dengan teman dari berbagai suku mencerminkan sila ...",
+"options": [
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 2,
+"explanation": "Keberagaman dipandang sebagai kekayaan bangsa.",
+"is_active": true
+},
+{
+"code": "PEN-013",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Menolak ajakan permusuhan antarsuku mencerminkan sila ...",
+"options": [
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 1,
+"explanation": "Sikap ini menjaga persatuan.",
+"is_active": true
+},
+{
+"code": "PEN-014",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Melestarikan budaya daerah sebagai kekayaan nasional mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 0,
+"explanation": "Budaya daerah menjadi bagian identitas bangsa.",
+"is_active": true
+},
+{
+"code": "PEN-015",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Menyelesaikan masalah kelas melalui musyawarah mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+],
+"correct_index": 3,
+"explanation": "Musyawarah adalah inti sila keempat.",
+"is_active": true
+},
+{
+"code": "PEN-016",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Menggunakan hak pilih dalam pemilihan umum mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Kemanusiaan yang adil dan beradab",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+"Persatuan Indonesia"
+],
+"correct_index": 2,
+"explanation": "Pemilu adalah wujud kedaulatan rakyat.",
+"is_active": true
+},
+{
+"code": "PEN-017",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Menghormati hasil keputusan musyawarah mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+"Ketuhanan Yang Maha Esa",
+"Kemanusiaan yang adil dan beradab"
+],
+"correct_index": 1,
+"explanation": "Keputusan bersama harus dilaksanakan dengan tanggung jawab.",
+"is_active": true
+},
+{
+"code": "PEN-018",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Menyampaikan pendapat dengan sopan dan menghargai pendapat orang lain mencerminkan sila ...",
+"options": [
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa"
+],
+"correct_index": 0,
+"explanation": "Sila keempat menghargai perbedaan pendapat.",
+"is_active": true
+},
+{
+"code": "PEN-019",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Tidak memaksakan kehendak dalam rapat mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+],
+"correct_index": 3,
+"explanation": "Pemaksaan kehendak bertentangan dengan musyawarah.",
+"is_active": true
+},
+{
+"code": "PEN-020",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Memilih ketua kelas secara demokratis mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+"Ketuhanan Yang Maha Esa"
+],
+"correct_index": 2,
+"explanation": "Demokrasi dalam skala kecil.",
+"is_active": true
+},
+{
+"code": "PEN-021",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Bersikap adil dalam pembagian tugas kelompok mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Persatuan Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 1,
+"explanation": "Keadilan sosial mencakup sikap adil sehari-hari.",
+"is_active": true
+},
+{
+"code": "PEN-022",
+"category": "Penerapan Pancasila",
+"difficulty": "mudah",
+"question": "Membayar pajak tepat waktu mencerminkan sila ...",
+"options": [
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia"
+],
+"correct_index": 0,
+"explanation": "Pajak digunakan untuk kesejahteraan bersama.",
+"is_active": true
+},
+{
+"code": "PEN-023",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Menghargai hasil karya orang lain mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Keadilan sosial bagi seluruh rakyat Indonesia"
+],
+"correct_index": 3,
+"explanation": "Menghargai karya merupakan bagian sikap adil.",
+"is_active": true
+},
+{
+"code": "PEN-024",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Hidup hemat dan tidak berlebihan mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Persatuan Indonesia",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 2,
+"explanation": "Hidup sederhana mencerminkan keadilan sosial.",
+"is_active": true
+},
+{
+"code": "PEN-025",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Memberi bantuan kepada warga kurang mampu mencerminkan sila ...",
+"options": [
+"Persatuan Indonesia",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Ketuhanan Yang Maha Esa",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan"
+],
+"correct_index": 1,
+"explanation": "Pemerataan kesejahteraan adalah inti sila kelima.",
+"is_active": true
+},
+{
+"code": "PEN-026",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Tidak menggunakan hak milik untuk merugikan kepentingan umum mencerminkan sila ...",
+"options": [
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Persatuan Indonesia",
+"Ketuhanan Yang Maha Esa"
+],
+"correct_index": 0,
+"explanation": "Hak individu diimbangi kepentingan sosial.",
+"is_active": true
+},
+{
+"code": "PEN-027",
+"category": "Penerapan Pancasila",
+"difficulty": "sedang",
+"question": "Sikap tolong-menolong dalam kerja bakti mencerminkan sila ...",
+"options": [
+"Ketuhanan Yang Maha Esa",
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Persatuan Indonesia"
+],
+"correct_index": 3,
+"explanation": "Gotong royong memperkuat persatuan warga.",
+"is_active": true
+},
+{
+"code": "PEN-028",
+"category": "Penerapan Pancasila",
+"difficulty": "sulit",
+"question": "Seseorang menolak bantuan tetangga yang berbeda keyakinan karena prasangka. Sikap ini bertentangan terutama dengan sila ...",
+"options": [
+"Kerakyatan yang dipimpin hikmat kebijaksanaan",
+"Keadilan sosial bagi seluruh rakyat Indonesia",
+"Kemanusiaan yang adil dan beradab",
+"Ketuhanan Yang Maha Esa saja"
+],
+"correct_index": 2,
+"explanation": "Prasangka melanggar prinsip memperlakukan manusia dengan beradab dan adil.",
+"is_active": true
+},
+{
+"code": "MAS-001",
+"category": "Pancasila di Masyarakat",
+"difficulty": "mudah",
+"question": "Kerja bakti membersihkan lingkungan merupakan contoh ...",
+"options": [
+"individualisme",
+"gotong royong",
+"persaingan",
+"diskriminasi"
+],
+"correct_index": 1,
+"explanation": "Gotong royong adalah ciri budaya Indonesia.",
+"is_active": true
+},
+{
+"code": "MAS-002",
+"category": "Pancasila di Masyarakat",
+"difficulty": "mudah",
+"question": "Musyawarah warga untuk menyelesaikan masalah lingkungan mencerminkan nilai ...",
+"options": [
+"kerakyatan",
+"individualisme",
+"pemaksaan",
+"persaingan"
+],
+"correct_index": 0,
+"explanation": "Musyawarah adalah wujud nilai sila keempat.",
+"is_active": true
+},
+{
+"code": "MAS-003",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Tradisi gotong royong di Jawa dalam membangun rumah warga dikenal dengan istilah ...",
+"options": [
+"mapalus",
+"pela gandong",
+"huma betang",
+"sambatan"
+],
+"correct_index": 3,
+"explanation": "Sambatan adalah tradisi saling bantu di Jawa.",
+"is_active": true
+},
+{
+"code": "MAS-004",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Tradisi gotong royong di Minahasa dikenal dengan istilah ...",
+"options": [
+"sambatan",
+"subak",
+"mapalus",
+"marsiadapari"
+],
+"correct_index": 2,
+"explanation": "Mapalus mengandung semangat kerja sama.",
+"is_active": true
+},
+{
+"code": "MAS-005",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Tradisi persaudaraan antardesa di Maluku yang melintasi perbedaan agama dikenal sebagai ...",
+"options": [
+"mapalus",
+"pela gandong",
+"sambatan",
+"subak"
+],
+"correct_index": 1,
+"explanation": "Pela gandong menjaga persaudaraan lintas agama.",
+"is_active": true
+},
+{
+"code": "MAS-006",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Rumah panjang suku Dayak yang dihuni berbagai keluarga dan mencerminkan toleransi disebut ...",
+"options": [
+"huma betang",
+"rumah gadang",
+"tongkonan",
+"joglo"
+],
+"correct_index": 0,
+"explanation": "Huma betang menjadi simbol kebersamaan.",
+"is_active": true
+},
+{
+"code": "MAS-007",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Sistem irigasi tradisional di Bali yang berlandaskan kebersamaan disebut ...",
+"options": [
+"sambatan",
+"mapalus",
+"huma betang",
+"subak"
+],
+"correct_index": 3,
+"explanation": "Subak diakui sebagai warisan budaya dunia UNESCO.",
+"is_active": true
+},
+{
+"code": "MAS-008",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Tradisi saling membantu dalam pekerjaan bertani pada masyarakat Batak dikenal dengan istilah ...",
+"options": [
+"sambatan",
+"pela gandong",
+"marsiadapari",
+"mapalus"
+],
+"correct_index": 2,
+"explanation": "Marsiadapari berarti bekerja sama saling membantu.",
+"is_active": true
+},
+{
+"code": "MAS-009",
+"category": "Pancasila di Masyarakat",
+"difficulty": "mudah",
+"question": "Bersikap toleran saat tetangga merayakan hari raya agama lain mencerminkan ...",
+"options": [
+"sikap individualis",
+"kehidupan beragama yang rukun",
+"persaingan sosial",
+"pemaksaan kehendak"
+],
+"correct_index": 1,
+"explanation": "Toleransi memperkuat kerukunan.",
+"is_active": true
+},
+{
+"code": "MAS-010",
+"category": "Pancasila di Masyarakat",
+"difficulty": "mudah",
+"question": "Contoh penerapan Pancasila di lingkungan kampus adalah ...",
+"options": [
+"tidak mencontek saat ujian",
+"memilih-milih teman",
+"menyontek tugas teman",
+"menyebarkan kabar bohong"
+],
+"correct_index": 0,
+"explanation": "Kejujuran akademik mencerminkan nilai Pancasila.",
+"is_active": true
+},
+{
+"code": "MAS-011",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Plagiarisme di lingkungan kampus bertentangan dengan nilai ...",
+"options": [
+"kerja sama",
+"gotong royong",
+"musyawarah",
+"kejujuran dan keadilan"
+],
+"correct_index": 3,
+"explanation": "Plagiarisme merugikan pemilik karya.",
+"is_active": true
+},
+{
+"code": "MAS-012",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Organisasi mahasiswa yang memutuskan program kerja lewat musyawarah menerapkan sila ...",
+"options": [
+"pertama",
+"kedua",
+"keempat",
+"kelima"
+],
+"correct_index": 2,
+"explanation": "Musyawarah adalah wujud kerakyatan.",
+"is_active": true
+},
+{
+"code": "MAS-013",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Mahasiswa yang aktif dalam kegiatan pengabdian masyarakat menerapkan nilai ...",
+"options": [
+"individualisme",
+"kepedulian sosial dan keadilan sosial",
+"konsumtif",
+"pasif"
+],
+"correct_index": 1,
+"explanation": "Pengabdian masyarakat adalah bagian tridharma perguruan tinggi.",
+"is_active": true
+},
+{
+"code": "MAS-014",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Menyebarkan berita bohong (hoaks) di media sosial bertentangan dengan nilai ...",
+"options": [
+"kemanusiaan dan persatuan",
+"gotong royong",
+"musyawarah",
+"keadilan sosial saja"
+],
+"correct_index": 0,
+"explanation": "Hoaks dapat memecah belah masyarakat.",
+"is_active": true
+},
+{
+"code": "MAS-015",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Sikap bijak bermedia sosial mencerminkan ...",
+"options": [
+"kebebasan tanpa batas",
+"sikap acuh",
+"persaingan tidak sehat",
+"tanggung jawab dan etika"
+],
+"correct_index": 3,
+"explanation": "Etika digital mencerminkan nilai kemanusiaan.",
+"is_active": true
+},
+{
+"code": "MAS-016",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Menghormati perbedaan pendapat dalam diskusi kelas mencerminkan ...",
+"options": [
+"sikap otoriter",
+"sikap apatis",
+"sikap demokratis",
+"sikap menang sendiri"
+],
+"correct_index": 2,
+"explanation": "Demokrasi memerlukan penghargaan pada perbedaan.",
+"is_active": true
+},
+{
+"code": "MAS-017",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Warga yang ikut menjaga keamanan lingkungan melalui ronda mencerminkan ...",
+"options": [
+"persaingan",
+"gotong royong",
+"individualisme",
+"diskriminasi"
+],
+"correct_index": 1,
+"explanation": "Ronda adalah tradisi menjaga lingkungan bersama.",
+"is_active": true
+},
+{
+"code": "MAS-018",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Partisipasi dalam pemilihan umum merupakan wujud pengamalan sila ...",
+"options": [
+"keempat",
+"pertama",
+"kedua",
+"ketiga"
+],
+"correct_index": 0,
+"explanation": "Hak pilih adalah wujud kedaulatan rakyat.",
+"is_active": true
+},
+{
+"code": "MAS-019",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Bela negara tidak selalu berarti perang. Contoh bela negara non-militer adalah ...",
+"options": [
+"membolos",
+"merusak fasilitas umum",
+"menyebarkan hoaks",
+"belajar dengan sungguh-sungguh"
+],
+"correct_index": 3,
+"explanation": "Bela negara mencakup kontribusi di berbagai bidang.",
+"is_active": true
+},
+{
+"code": "MAS-020",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Sikap menjaga kebersihan lingkungan mencerminkan ...",
+"options": [
+"pemborosan",
+"persaingan",
+"tanggung jawab terhadap kemanusiaan dan keadilan antargenerasi",
+"sikap apatis"
+],
+"correct_index": 2,
+"explanation": "Lingkungan yang baik merupakan hak semua orang.",
+"is_active": true
+},
+{
+"code": "MAS-021",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Radikalisme yang menolak perbedaan bertentangan dengan ...",
+"options": [
+"gotong royong saja",
+"Bhinneka Tunggal Ika",
+"tradisi daerah",
+"keputusan RT"
+],
+"correct_index": 1,
+"explanation": "Semboyan itu menerima keberagaman.",
+"is_active": true
+},
+{
+"code": "MAS-022",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Sikap intoleran terhadap kelompok lain bertentangan dengan sila ...",
+"options": [
+"kedua dan ketiga",
+"hanya kelima",
+"tidak ada",
+"hanya keempat"
+],
+"correct_index": 0,
+"explanation": "Intoleransi merendahkan martabat dan memecah persatuan.",
+"is_active": true
+},
+{
+"code": "MAS-023",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Warga yang memberi bantuan saat tetangga sakit menerapkan nilai ...",
+"options": [
+"individualisme",
+"persaingan",
+"apatisme",
+"kemanusiaan dan gotong royong"
+],
+"correct_index": 3,
+"explanation": "Kepedulian sosial hidup di masyarakat.",
+"is_active": true
+},
+{
+"code": "MAS-024",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Penggunaan bahasa Indonesia sebagai bahasa persatuan merupakan wujud ...",
+"options": [
+"keseragaman budaya",
+"penolakan bahasa daerah",
+"semangat persatuan",
+"kepentingan satu suku"
+],
+"correct_index": 2,
+"explanation": "Bahasa Indonesia ditetapkan dalam Sumpah Pemuda 1928.",
+"is_active": true
+},
+{
+"code": "MAS-025",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Sumpah Pemuda yang menjadi tonggak persatuan diikrarkan pada ...",
+"options": [
+"17 Agustus 1945",
+"28 Oktober 1928",
+"1 Juni 1945",
+"20 Mei 1908"
+],
+"correct_index": 1,
+"explanation": "Ikrar Sumpah Pemuda menegaskan satu tanah air, bangsa, dan bahasa.",
+"is_active": true
+},
+{
+"code": "MAS-026",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Menyelesaikan perbedaan pendapat tanpa kekerasan mencerminkan ...",
+"options": [
+"sikap demokratis dan beradab",
+"sikap otoriter",
+"sikap agresif",
+"sikap tertutup"
+],
+"correct_index": 0,
+"explanation": "Dialog adalah ciri masyarakat Pancasila.",
+"is_active": true
+},
+{
+"code": "MAS-027",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Pemerintah yang membangun fasilitas kesehatan di daerah terpencil menerapkan sila ...",
+"options": [
+"pertama",
+"kedua",
+"ketiga",
+"kelima"
+],
+"correct_index": 3,
+"explanation": "Pemerataan pembangunan adalah wujud keadilan sosial.",
+"is_active": true
+},
+{
+"code": "MAS-028",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Pelaksanaan pemilu yang jujur dan adil mencerminkan penerapan sila ...",
+"options": [
+"hanya pertama",
+"hanya kedua",
+"keempat dan kelima",
+"hanya ketiga"
+],
+"correct_index": 2,
+"explanation": "Pemilu menyalurkan kedaulatan rakyat secara adil.",
+"is_active": true
+},
+{
+"code": "MAS-029",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sulit",
+"question": "Sikap warga yang menolak sistem dan memilih menyelesaikan masalah lewat main hakim sendiri bertentangan dengan ...",
+"options": [
+"gotong royong",
+"kemanusiaan yang adil dan beradab",
+"Bhinneka Tunggal Ika saja",
+"kerja bakti"
+],
+"correct_index": 1,
+"explanation": "Main hakim sendiri melanggar hukum dan martabat manusia.",
+"is_active": true
+},
+{
+"code": "MAS-030",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Koperasi sebagai usaha bersama mencerminkan nilai ...",
+"options": [
+"kekeluargaan dan gotong royong",
+"individualisme",
+"persaingan bebas",
+"monopoli"
+],
+"correct_index": 0,
+"explanation": "Gagasan koperasi dikembangkan Mohammad Hatta.",
+"is_active": true
+},
+{
+"code": "MAS-031",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sedang",
+"question": "Kegiatan donor darah yang diikuti warga lintas agama mencerminkan ...",
+"options": [
+"persaingan",
+"diskriminasi",
+"individualisme",
+"kemanusiaan dan persatuan"
+],
+"correct_index": 3,
+"explanation": "Kegiatan itu melampaui sekat agama.",
+"is_active": true
+},
+{
+"code": "MAS-032",
+"category": "Pancasila di Masyarakat",
+"difficulty": "sulit",
+"question": "Mahasiswa yang mengorganisir bantuan banjir tanpa memandang latar belakang korban menerapkan sila ...",
+"options": [
+"hanya pertama",
+"hanya ketiga",
+"kedua dan kelima",
+"hanya keempat"
+],
+"correct_index": 2,
+"explanation": "Kemanusiaan dan keadilan sosial hadir dalam aksi tersebut.",
+"is_active": true
+}
+]
